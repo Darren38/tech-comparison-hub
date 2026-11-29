@@ -1,5 +1,16 @@
 # Changelog
 
+## 29 November 2026
+
+
+Weekly update, and a fix for two automatic updates that had stopped since the last update.
+
+- Fixed: the daily search for new phones and tablets on the makers' sites, and the read of Apple's and Samsung's own update pages, had stopped working since 24 November because of a mistake in the last update. Nothing was missed in the meantime (no new models, and no new Apple or Samsung releases); both run again.
+- The tests that run before every update now check each automatic tool for this kind of mistake, so it can't reach the site again.
+- The AnTuTu refresh confirmed working: version 12 is read daily, and the version 11 scores stay as recorded.
+- 9 news reports (iPhone Duo inner-screen repairs, the US ruling on Galaxy S25 cameras, end of updates for the Redmi Note 12 Pro series, a Korean review of iPhone 16 AI advertising, November security updates for Samsung phones, One UI 9 for the Tab A11+, vivo X500 prices in India, Mate X8 pre-orders) and 4 reviews (Motorola Signature 27 hands-on, iPhone Duo after a few days, AirPods Pro 3 after a year, Galaxy Z Fold 8 after months) added to the checked documents.
+- vivo V80: Malaysian prices for the 256 GB (RM2,699) and 512 GB (RM3,299) versions. iQOO 16: launching in Malaysia on 8 December. Huawei Mate X8: on pre-order in China, on sale from 4 December.
+
 ## 24 November 2026
 
 

@@ -2193,5 +2193,185 @@
     ],
     "summary": "The transparent ice-blue 12 Pro+ goes on sale in China on 24 November in one 16 GB / 512 GB version at CNY 7,999 (CNY 7,499 where the CNY 500 subsidy applies).",
     "lang": "zh"
+  },
+  {
+    "id": "ithome-iphone-duo-inner-screen-repair-first",
+    "kind": "news",
+    "type": "issue",
+    "source": "ithome",
+    "class": "news",
+    "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
+    "url": "https://www.ithome.com/1/034/042.htm",
+    "published": "2026-11-28",
+    "accessed": "2026-11-29",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "durability"
+    ],
+    "summary": "Now that repair parts reach Apple Stores and authorised providers, a cracked iPhone Duo inner screen is repaired (inner screen with hinge assembly and both batteries) instead of the whole phone being swapped. AppleCare+ express replacement remains, charged as accidental damage (USD 99 in the US).",
+    "lang": "zh"
+  },
+  {
+    "id": "ithome-galaxy-s25-itc-maxell-ruling",
+    "kind": "news",
+    "type": "issue",
+    "region": "US",
+    "source": "ithome",
+    "class": "news",
+    "title": "美国 ITC 认定三星侵犯日企 Maxell 相机专利，Galaxy S25 系列在美或遭进口禁令",
+    "url": "https://www.ithome.com/1/033/836.htm",
+    "published": "2026-11-28",
+    "accessed": "2026-11-29",
+    "devices": [
+      "samsung-galaxy-s25",
+      "samsung-galaxy-s25-plus",
+      "samsung-galaxy-s25-ultra"
+    ],
+    "facets": [
+      "camera"
+    ],
+    "summary": "The US trade commission found that the Galaxy S25 series infringes one Maxell patent on framing guides in the camera viewfinder, and issued an import ban that is now in a 60-day presidential review. Phones already sold, warranty replacements and models with Samsung's redesigned camera feature are not affected.",
+    "lang": "zh"
+  },
+  {
+    "id": "ithome-redmi-note-12-pro-end-of-support",
+    "kind": "news",
+    "type": "software-update",
+    "source": "ithome",
+    "class": "news",
+    "title": "小米 12S、MIX Fold 2、Redmi Note 12 Pro 等多款机型终止软件支持",
+    "url": "https://www.ithome.com/1/033/146.htm",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "redmi-note-12-pro",
+      "redmi-note-12-pro-5g",
+      "redmi-note-12-pro-plus-5g"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "Xiaomi added seven 2022 phones to its end-of-support list on 26 November, including the Redmi Note 12 Pro series: no further software or security updates, apart from a possible fix for a very serious vulnerability.",
+    "lang": "zh"
+  },
+  {
+    "id": "macrumors-iphone-16-korea-ai-advertising-review",
+    "kind": "news",
+    "type": "issue",
+    "source": "macrumors",
+    "class": "news",
+    "title": "Apple Faces Korean Regulator Review Over iPhone 16 AI Advertising",
+    "url": "https://www.macrumors.com/2026/11/26/apple-korea-regulator-iphone-16-ai-advertising/",
+    "published": "2026-11-26",
+    "accessed": "2026-11-29",
+    "devices": [
+      "apple-iphone-16",
+      "apple-iphone-16-plus",
+      "apple-iphone-16-pro",
+      "apple-iphone-16-pro-max"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "South Korea's Fair Trade Commission investigators referred Apple for review, alleging iPhone 16 advertising overstated which Apple Intelligence features were available; Siri's personal context, advertised for Korea in April 2025, arrived in October 2026. Apple disagrees, and no ruling or penalty has been issued."
+  },
+  {
+    "id": "sammobile-z-flip6-z-fold6-november-2026-patch",
+    "kind": "news",
+    "type": "security",
+    "source": "sammobile",
+    "class": "news",
+    "title": "Galaxy Z Flip 6, Z Fold 6 get November 2026 security update",
+    "url": "https://www.sammobile.com/news/galaxy-z-flip-6-z-fold-6-get-november-2026-security-update/",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "samsung-galaxy-z-flip6",
+      "samsung-galaxy-z-fold6"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "The November 2026 security patch (179 fixes) is reaching the Galaxy Z Flip6 and Z Fold6, first in India; the Fold6 firmware is F956BXXS4EZK4."
+  },
+  {
+    "id": "sammobile-tab-a11-plus-one-ui-9-rollout",
+    "kind": "news",
+    "type": "software-update",
+    "source": "sammobile",
+    "class": "news",
+    "title": "Galaxy Tab A11+ One UI 9.0 update starts reaching more countries",
+    "url": "https://www.sammobile.com/news/galaxy-tab-a11-one-ui-9-0-update-starts-reaching-more-countries/",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "samsung-galaxy-tab-a11-plus"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "One UI 9.0, with the November 2026 security patch, is rolling out to the Galaxy Tab A11+ beyond South Korea, India first (firmware X230XXU7CZK7, about 2.4 GB). It adds a Warranty and care menu and a location privacy indicator."
+  },
+  {
+    "id": "sammobile-galaxy-a55-november-2026-patch",
+    "kind": "news",
+    "type": "security",
+    "source": "sammobile",
+    "class": "news",
+    "title": "Galaxy A55 gets November 2026 security update",
+    "url": "https://www.sammobile.com/news/galaxy-a55-gets-november-2026-security-update/",
+    "published": "2026-11-26",
+    "accessed": "2026-11-29",
+    "devices": [
+      "samsung-galaxy-a55-5g"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "The Galaxy A55's first update after One UI 9.0 brings the November 2026 security patch (179 fixes), starting in Europe (firmware A556BXXSJEZK2)."
+  },
+  {
+    "id": "mydrivers-vivo-x500-series-india-prices",
+    "kind": "news",
+    "type": "price",
+    "region": "IN",
+    "source": "mydrivers",
+    "class": "news",
+    "title": "8587元起 vivo X500系列印度发布！Pro Max贵近5000元",
+    "url": "https://news.mydrivers.com/1/1169/1169361.htm",
+    "published": "2026-11-29",
+    "accessed": "2026-11-29",
+    "devices": [
+      "vivo-x500",
+      "vivo-x500-pro",
+      "vivo-x500-pro-max"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "The X500 series launched in India, on sale from 3 December, with the same chips as in China; the X500 Pro Max costs INR 164,999 (12 GB / 256 GB) or INR 179,999 (12 GB / 512 GB). 快科技 works out the Indian prices as 56 to 69% above the Chinese ones.",
+    "lang": "zh"
+  },
+  {
+    "id": "mydrivers-mate-x8-preorders-sale-4-december",
+    "kind": "news",
+    "type": "availability",
+    "region": "CN",
+    "source": "mydrivers",
+    "class": "news",
+    "title": "华为Mate X8定价太香：12999元供不应求 黄牛趁势加价销售",
+    "url": "https://news.mydrivers.com/1/1168/1168608.htm",
+    "published": "2026-11-26",
+    "accessed": "2026-11-29",
+    "devices": [
+      "huawei-mate-x8"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "Mate X8 pre-orders are open in China at the same CNY 12,999 starting price as the Mate X7, with the standard model on sale from 4 December at 10:08; resellers were already offering orders above the list price.",
+    "lang": "zh"
   }
 ]

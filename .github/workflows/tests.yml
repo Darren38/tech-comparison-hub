@@ -46,6 +46,10 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.12"
+      # Version 44: a tool that uses a name it never imports compiles fine and only crashes when the scheduled job runs it
+      # (Version 43's carry() in auto_devices.py and fetch_official.py); this stops the release instead
+      - name: Every Python tool defines or imports each name it uses
+        run: python tests/undefined_names.py
       - name: Device pages this release changes
         id: c
         run: echo "devices=$(python tests/changed_devices.py origin/main)" >> "$GITHUB_OUTPUT"

@@ -27,6 +27,32 @@
       "class": "news",
       "accessed": "2026-11-21",
       "note": "Pre-order price; Lowyat gives 'from RM2,399'. vivo Malaysia sells 128, 256 and 512 GB versions."
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 2699,
+      "config": "8 GB / 256 GB",
+      "date": "2026-11-20",
+      "type": "launch",
+      "source": "nasilemaktech",
+      "url": "https://nasilemaktech.com/vivo-v80-pre-order-malaysia-price/",
+      "class": "news",
+      "accessed": "2026-11-29",
+      "note": "Pre-order price; RM2,899 normal price (Nasi Lemak Tech)."
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 3299,
+      "config": "8 GB / 512 GB",
+      "date": "2026-11-20",
+      "type": "launch",
+      "source": "nasilemaktech",
+      "url": "https://nasilemaktech.com/vivo-v80-pre-order-malaysia-price/",
+      "class": "news",
+      "accessed": "2026-11-29",
+      "note": "Pre-order price; RM3,499 normal price (Nasi Lemak Tech)."
     }
   ],
   "specs": {

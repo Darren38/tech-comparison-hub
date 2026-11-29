@@ -79,6 +79,7 @@ def main_text(page: str) -> str:
 APPLE_OS = re.compile(r"^(iOS|iPadOS|watchOS)\s+(\d+(?:\.\d+)*)", re.I)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_headlines import load_keys, match_devices, normalize  # noqa: E402  (same device matching as the headlines)
+from source_status import carry  # noqa: E402  (Version 44: the import Version 43 left out)
 
 _robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
 

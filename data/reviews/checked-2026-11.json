@@ -155,5 +155,177 @@
         "text": "Pixel photos look softer and more natural, which some will prefer, and the Pixel takes the photo noticeably faster."
       }
     ]
+  },
+  {
+    "id": "9to5google-motorola-signature-27-hands-on",
+    "kind": "review",
+    "source": "9to5google",
+    "class": "reviewer",
+    "title": "Motorola Signature 27 hands-on: Pure elegance on display",
+    "url": "https://9to5google.com/2026/11/25/motorola-signature-27-hands-on/",
+    "published": "2026-11-25",
+    "accessed": "2026-11-29",
+    "devices": [
+      "motorola-signature-27"
+    ],
+    "facets": [
+      "build",
+      "display",
+      "software",
+      "performance"
+    ],
+    "method": "Hands-on after about a day with a retail-style unit.",
+    "findings": [
+      {
+        "subject": "motorola-signature-27",
+        "facet": "build",
+        "stance": "positive",
+        "text": "The textile back, ribbed metal frame and curved edges make it very comfortable to hold, and it feels lighter than its weight suggests."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The 120 Hz LTPO tandem OLED gets very bright in sunlight and uses DC dimming above 20 % brightness, PWM below."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "software",
+        "stance": "neutral",
+        "text": "Android 17 brings Pixel-like features, but the reviewer isn't sold on the new gradient styling of the system UI."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "performance",
+        "stance": "positive",
+        "text": "Apps open instantly and animations are quick; possibly the fastest phone the reviewer has used."
+      }
+    ]
+  },
+  {
+    "id": "9to5mac-iphone-duo-diary-early-use",
+    "kind": "review",
+    "source": "9to5mac",
+    "class": "reviewer",
+    "title": "iPhone Duo Diary: Pros & cons in early real-life use",
+    "url": "https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use/",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "display",
+      "build",
+      "software",
+      "value"
+    ],
+    "method": "First days of daily use as the reviewer's only iPhone.",
+    "findings": [
+      {
+        "subject": "apple-iphone-duo",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The inner screen works like a pocket iPad mini: better for video, photos and ebooks than any other iPhone, and the anti-reflective coating impresses."
+      },
+      {
+        "subject": "apple-iphone-duo",
+        "facet": "build",
+        "stance": "negative",
+        "text": "Heavier than the iPhone 18 Pro Max and tiring to hold in one hand; using only the outer screen is a poor trade."
+      },
+      {
+        "subject": "apple-iphone-duo",
+        "facet": "software",
+        "stance": "negative",
+        "text": "Touch ID instead of Face ID is a daily annoyance, made worse because the button moves with the orientation; most unoptimised apps can be resized to work."
+      },
+      {
+        "subject": "apple-iphone-duo",
+        "facet": "value",
+        "stance": "negative",
+        "text": "It costs about as much as an iPhone and an iPad mini together."
+      }
+    ]
+  },
+  {
+    "id": "9to5mac-airpods-pro-3-one-year-later",
+    "kind": "review",
+    "source": "9to5mac",
+    "class": "reviewer",
+    "title": "AirPods Pro 3 one year later: Still the best, and getting even better",
+    "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later/",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "apple-airpods-pro-3"
+    ],
+    "facets": [
+      "build",
+      "audio",
+      "battery",
+      "software"
+    ],
+    "method": "Long-term use: worn daily for a year.",
+    "findings": [
+      {
+        "subject": "apple-airpods-pro-3",
+        "facet": "build",
+        "stance": "positive",
+        "text": "Comfortable after a year of daily wear; the new fit noticeably improves noise cancellation, although some users dislike it."
+      },
+      {
+        "subject": "apple-airpods-pro-3",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "Total battery life is lower than the AirPods Pro 2's on paper, but the longer life per charge of the buds lasts most travel days."
+      },
+      {
+        "subject": "apple-airpods-pro-3",
+        "facet": "software",
+        "stance": "positive",
+        "text": "Software updates have added features over the year, such as heart-rate sync with gym equipment and Precision Finding from Apple Watch."
+      }
+    ]
+  },
+  {
+    "id": "9to5google-galaxy-z-fold8-long-term",
+    "kind": "review",
+    "source": "9to5google",
+    "class": "reviewer",
+    "title": "I'm so glad I didn't give up on the Galaxy Z Fold 8",
+    "url": "https://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8/",
+    "published": "2026-11-27",
+    "accessed": "2026-11-29",
+    "devices": [
+      "samsung-galaxy-z-fold8",
+      "samsung-galaxy-z-fold8-ultra"
+    ],
+    "facets": [
+      "build",
+      "display",
+      "camera"
+    ],
+    "method": "Months of use, coming from the Galaxy Z Fold 8 Ultra.",
+    "findings": [
+      {
+        "subject": "samsung-galaxy-z-fold8",
+        "facet": "build",
+        "stance": "positive",
+        "text": "The wider, squarer outer screen took getting used to, but is now usable for most apps without opening the phone."
+      },
+      {
+        "subject": "samsung-galaxy-z-fold8",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The wide inner screen works best rotated to portrait for most apps; for video and multitasking the Ultra's is better."
+      },
+      {
+        "subject": "samsung-galaxy-z-fold8",
+        "facet": "camera",
+        "stance": "negative",
+        "text": "Its cameras are less capable than the Fold 8 Ultra's, the main trade-off for the smaller body."
+      }
+    ]
   }
 ]

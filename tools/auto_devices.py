@@ -59,6 +59,7 @@ sys.path.insert(0, str(ROOT / "tools" / "v6-import"))
 from devices_all import AUTO_DEVICES, data_devices, read_auto  # noqa: E402
 from extract import extract, text_of  # noqa: E402
 from chips import clean_name, chip_id as chip_slug, vendor_of, family_of  # noqa: E402
+from source_status import carry  # noqa: E402  (Version 44: the import Version 43 left out)
 
 UA = "Mozilla/5.0 (compatible; TechComparisonHub/1.0)"  # Version 25: no author name or address in requests (user)
 DELAY = {"www.honor.com": 30}     # HONOR's robots.txt asks for 30 seconds between requests
