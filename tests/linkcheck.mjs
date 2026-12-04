@@ -2,7 +2,14 @@
 // 1. Every checked or automatic document that names devices: each device's page links to the document.
 // 2. The News / Reviews lists show each such document with links to all its devices.
 // 3. A sample of automatic headlines tagged to devices: each device page's headline section links to the headline.
-const [port, base] = process.argv.slice(2);
+// Version 45: an optional third argument "k/n" checks only part k of n of the device pages, so GitHub can run the parts side by
+// side (one job took about 33 minutes). A device's part comes from its id, not its place in the list: every part builds the
+// site from live data on its own, and an id always lands in the same part, so together the parts open every page once.
+// Part 1 also checks the News and Reviews lists.
+const [port, base, shardArg = '1/1'] = process.argv.slice(2);
+const [shardK, shardN] = shardArg.split('/').map(Number);
+if (!(shardN >= 1 && shardK >= 1 && shardK <= shardN)) throw new Error(`bad part ${shardArg}; use k/n`);
+const inShard = (id) => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % shardN === shardK - 1;
 const tab = await (await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: 'PUT' })).json();
 const ws = new WebSocket(tab.webSocketDebuggerUrl);
 await new Promise((r) => ws.addEventListener('open', r, { once: true }));
@@ -51,7 +58,8 @@ const headDevs = [...headSample.keys()].slice(0, 60);
 const missing = []; const unknownDev = []; let checked = 0, headChecked = 0;
 // Version 38: LINKCHECK_DEVICES=id,id,... checks only those device pages (a release's changed devices); empty = all
 const only = new Set((process.env.LINKCHECK_DEVICES ?? '').split(',').map((x) => x.trim()).filter(Boolean));
-const devicesToOpen = [...new Set([...byDevice.keys(), ...headDevs])].filter((d) => !only.size || only.has(d));
+const devicesToOpen = [...new Set([...byDevice.keys(), ...headDevs])].filter((d) => (!only.size || only.has(d)) && inShard(d));
+if (shardN > 1) console.log(`part ${shardK} of ${shardN}: ${devicesToOpen.length} device page(s)`);
 if (only.size) console.log(`only the ${devicesToOpen.length} changed device page(s) of ${only.size} listed`);
 for (const dev of devicesToOpen) {
   if (!devIds.has(dev)) { unknownDev.push(dev); continue; }
@@ -67,7 +75,7 @@ for (const dev of devicesToOpen) {
 console.log(`device pages opened: ${devicesToOpen.length}; document links checked: ${checked}; headline links checked: ${headChecked}`);
 // the other way: News and Reviews lists show each document with links to all its devices
 const listMissing = [];
-for (const [route, kinds] of [['#/news', ['news', 'official']], ['#/reviews', ['review', 'video', 'analysis']]]) {
+for (const [route, kinds] of shardK === 1 ? [['#/news', ['news', 'official']], ['#/reviews', ['review', 'video', 'analysis']]] : []) {
   await go(route, 4000);
   const cards = await ev(`(async () => { for (let k = 0; k < 80; k++) { const b = [...document.querySelectorAll('[data-docs-more]')][0]; if (!b) break; b.click(); await new Promise((r) => setTimeout(r, 200)); }
     return [...document.querySelectorAll('[data-list] .doc, [data-list] .timeline__item')].map((c) => ({ urls: [...c.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')) })); })()`);

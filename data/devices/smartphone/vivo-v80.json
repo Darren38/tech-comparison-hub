@@ -5,9 +5,9 @@
   "category": "smartphone",
   "series": "V",
   "form": "bar",
-  "status": "pre-order",
+  "status": "released",
   "announced": "2026-11-19",
-  "summary": "vivo's 2026 mid-range camera phone: a 50 MP ZEISS main camera with a 50 MP 3x periscope, a 6.59-inch 144 Hz AMOLED screen, the Snapdragon 7 Gen 4, a 7,200 mAh battery with 90 W charging, and IP68/IP69. Launched in Malaysia on 19 November 2026 at RM2,399 and up (pre-order).",
+  "summary": "vivo's 2026 mid-range camera phone: a 50 MP ZEISS main camera with a 50 MP 3x periscope, a 6.59-inch 144 Hz AMOLED screen, the Snapdragon 7 Gen 4, a 7,200 mAh battery with 90 W charging, and IP68/IP69. Launched in Malaysia on 19 November 2026 at RM2,399 and up; pre-orders, then on sale.",
   "highlights": [
     "50 MP ZEISS 3x periscope",
     "7,200 mAh, 90 W",
@@ -145,11 +145,11 @@
         "note": "vivo V80 product page on vivo Malaysia's site."
       },
       "status": {
-        "class": "news",
-        "source": "lowyat",
-        "url": "https://www.lowyat.net/2026/410029/vivo-v80-malaysia-launch/",
-        "checked": "2026-11-21",
-        "note": "Lowyat: on pre-order in Malaysia from 19 November 2026."
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/my/products/v80",
+        "checked": "2026-12-04",
+        "note": "On pre-order in Malaysia from 19 November 2026 (Lowyat); vivo Malaysia's page shows Buy now on 4 December 2026. Malaysian reports give 28 November as the first-sale day, so the release date is left open until a registered source states it."
       }
     }
   },

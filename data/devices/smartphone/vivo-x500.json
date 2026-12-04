@@ -97,8 +97,7 @@
       ],
       "storage_gb": [
         256,
-        512,
-        1024
+        512
       ]
     },
     "battery": {
@@ -186,6 +185,27 @@
         "url": "https://www.lowyat.net/2026/408514/vivo-x500-series-launch-malaysia/",
         "checked": "2026-11-22",
         "note": "7,500 mAh in Malaysia too (Lowyat's Malaysian launch report)."
+      },
+      "specs.memory.storage_gb": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/my/products/param/x500",
+        "checked": "2026-12-04",
+        "note": "Malaysia gets 256 GB and 512 GB; China also has more."
+      },
+      "specs.memory.ram_gb": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/my/products/param/x500",
+        "checked": "2026-12-04",
+        "note": "12 GB in Malaysia (vivo Malaysia's page; 24 GB there includes extended RAM)."
+      },
+      "specs.build.weight_g": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/my/products/param/x500",
+        "checked": "2026-12-04",
+        "note": "211 g in Gray and White, 213 g in Black (vivo Malaysia)."
       }
     }
   },

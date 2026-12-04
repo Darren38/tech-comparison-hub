@@ -1,5 +1,14 @@
 # Changelog
 
+## 4 December 2026
+
+
+Weekly update: phones that went on sale, Malaysian memory options, and faster tests before each update.
+
+- On sale now: the HONOR Magic9 Pro Max in Malaysia (from 4 December, RM5,999), the Xiaomi 18 Pro and 18 Pro Max in Malaysia (after pre-orders ended on 26 November), the vivo V80 in Malaysia, and the Huawei Mate X8 and Mate 90 Air in China (from 4 December). Each is read from the maker's own page.
+- vivo X500 and X500 Pro: the memory versions sold in Malaysia (256 and 512 GB; 256 GB), and their weights, from vivo Malaysia's specification pages.
+- The tests that run before every update check every page's links in three parts side by side instead of one long run, so the same full check finishes in about a third of the time.
+
 ## 29 November 2026
 
 

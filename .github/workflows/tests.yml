@@ -69,7 +69,10 @@ jobs:
           - { name: personas 3, script: persona3.mjs, args: "" }
           - { name: pages at desktop width, script: sweep.mjs, args: "1366 en detailed tests/routes.txt" }
           - { name: pages at phone width, script: sweep.mjs, args: "390 en detailed tests/routes.txt" }
-          - { name: links, script: linkcheck.mjs, args: "" }
+          # Version 45: the link check in three parts side by side (one job took about 33 of the run's 37 minutes)
+          - { name: links 1 of 3, script: linkcheck.mjs, args: "1/3" }
+          - { name: links 2 of 3, script: linkcheck.mjs, args: "2/3" }
+          - { name: links 3 of 3, script: linkcheck.mjs, args: "3/3" }
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

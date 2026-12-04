@@ -5,10 +5,10 @@
   "category": "smartphone",
   "series": "Mate X",
   "form": "foldable",
-  "status": "pre-order",
+  "status": "released",
   "announced": "2026-11-24",
   "segment": "flagship",
-  "summary": "Huawei's 2026 book-style foldable: an 8.2-inch inner and a 6.54-inch cover screen, the Kirin 9050 Pro, a variable-aperture 50 MP main camera with a 3.5x periscope, and a 6,200 mAh battery. Launched in China on 24 November 2026, on sale there from 4 December; no Malaysian launch announced.",
+  "summary": "Huawei's 2026 book-style foldable: an 8.2-inch inner and a 6.54-inch cover screen, the Kirin 9050 Pro, a variable-aperture 50 MP main camera with a 3.5x periscope, and a 6,200 mAh battery. Launched in China on 24 November 2026, on sale there since 4 December; no Malaysian launch announced.",
   "highlights": [
     "Kirin 9050 Pro",
     "8.2-inch inner + 6.54-inch cover screen",
@@ -179,8 +179,15 @@
         "class": "news",
         "source": "mydrivers",
         "url": "https://news.mydrivers.com/1/1168/1168608.htm",
-        "checked": "2026-11-29",
-        "note": "快科技 (26 November 2026): pre-orders open; the standard model goes on sale on 4 December at 10:08."
+        "checked": "2026-12-04",
+        "note": "快科技 (26 November 2026): pre-orders open; the standard model goes on sale on 4 December at 10:08. Huawei China's product page shows 立即购买 (buy now) on 4 December."
+      },
+      "released": {
+        "class": "news",
+        "source": "mydrivers",
+        "url": "https://news.mydrivers.com/1/1168/1168608.htm",
+        "checked": "2026-12-04",
+        "note": "快科技 (26 November 2026): pre-orders open; the standard model goes on sale on 4 December at 10:08. Huawei China's product page shows 立即购买 (buy now) on 4 December."
       }
     }
   },
@@ -194,5 +201,6 @@
     }
   },
   "dataStatus": "checked",
-  "checked": "2026-11-24"
+  "checked": "2026-11-24",
+  "released": "2026-12-04"
 }

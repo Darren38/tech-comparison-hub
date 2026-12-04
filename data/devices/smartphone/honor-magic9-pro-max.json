@@ -9,7 +9,7 @@
   "announced": "2026-09-28",
   "released": "2026-09-28",
   "segment": "flagship",
-  "summary": "HONOR's 2026 camera flagship, co-engineered with ARRI: a 200 MP 1/1.28-inch main camera and a 200 MP telephoto, the Snapdragon 8 Elite Extreme Gen 6 and an 8,000 mAh battery in Malaysia (8,800 mAh in China). On sale in China from 28 September 2026; Malaysian pre-orders at RM5,999 run until 3 December 2026, and the specifications here are the Malaysian model's.",
+  "summary": "HONOR's 2026 camera flagship, co-engineered with ARRI: a 200 MP 1/1.28-inch main camera and a 200 MP telephoto, the Snapdragon 8 Elite Extreme Gen 6 and an 8,000 mAh battery in Malaysia (8,800 mAh in China). On sale in China from 28 September 2026; on sale in Malaysia at RM5,999 since 4 December 2026, and the specifications here are the Malaysian model's.",
   "highlights": [
     "Snapdragon 8 Elite Extreme Gen 6",
     "200 MP 1/1.28\" main + 200 MP telephoto (ARRI)",
@@ -28,7 +28,7 @@
       "url": "https://www.lowyat.net/2026/410280/honor-magic9-pro-max-launch-malaysia/",
       "class": "news",
       "accessed": "2026-11-24",
-      "note": "Malaysian pre-orders until 3 December 2026, with free gifts (Lowyat); the only Malaysian version."
+      "note": "Pre-orders ran until 3 December 2026 (Lowyat); on sale from 4 December (HONOR Malaysia's page shows Buy). The only Malaysian version."
     },
     {
       "region": "CN",
@@ -243,6 +243,13 @@
         "url": "https://www.fonearena.com/blog/493508/honor-magic-9-pro-max-price-specifications-magic-9-magic-9-super-edition.html",
         "checked": "2026-11-24",
         "note": "Chinese capacity from the China launch reports; Malaysian capacity from HONOR Malaysia's specification page."
+      },
+      "status": {
+        "class": "official",
+        "source": "honor",
+        "url": "https://www.honor.com/my/phones/honor-magic9-pro-max/",
+        "checked": "2026-12-04",
+        "note": "On sale in Malaysia: HONOR Malaysia's page shows Buy on 4 December 2026 (Pre Order on 24 November)."
       }
     }
   },
