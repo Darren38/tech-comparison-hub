@@ -1,0 +1,138 @@
+{
+  "id": "oppo-watch-5",
+  "name": "OPPO Watch 5",
+  "brand": "oppo",
+  "category": "smartwatch",
+  "series": "Watch",
+  "form": "watch",
+  "status": "released",
+  "announced": "2026-12-05",
+  "released": "2026-12-05",
+  "prices": [
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 599,
+      "config": "Mint Green or Cool Black",
+      "date": "2026-12-05",
+      "type": "launch",
+      "source": "lowyat",
+      "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+      "class": "news",
+      "accessed": "2026-12-06"
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 699,
+      "config": "Twinkle Purple",
+      "date": "2026-12-05",
+      "type": "launch",
+      "source": "lowyat",
+      "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+      "class": "news",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-watch-5-en/list-page/600-600-purple.png",
+    "page": "https://www.oppo.com/my/accessories/watch-5/",
+    "credit": "OPPO Malaysia",
+    "checked": "2026-12-06"
+  },
+  "specs": {
+    "display": {
+      "size_in": 1.85,
+      "type": "AMOLED",
+      "resolution": "390 × 450",
+      "peak_nits": 3000,
+      "protection": "GG5 glass"
+    },
+    "battery": {
+      "life_h": 168,
+      "capacity_mah": 351
+    },
+    "connectivity": {
+      "gps": "Built-in GNSS",
+      "nfc": true,
+      "bluetooth": "Bluetooth 5.2",
+      "positioning": "Beidou, GPS, Galileo, GLONASS, QZSS"
+    },
+    "build": {
+      "dimensions": {
+        "height_mm": 42.0,
+        "width_mm": 37.27,
+        "depth_mm": 9.2
+      },
+      "weight_g": 25.0,
+      "water": "5 ATM",
+      "water_m": 50,
+      "ip": "IP69"
+    },
+    "software": {
+      "launch_os": "ColorOS Watch 17"
+    },
+    "charging": {
+      "claim": "Max charging time: about 90 minutes"
+    },
+    "sensors": "Accelerometer, Gyroscope sensor, Geomagnetic sensor, Optical heart rate sensor, Optical blood oxygen sensor, Wrist temperature sensor, Ambient light sensor",
+    "misc": {
+      "colors": "Twinkle Purple, Mint Green, Cool Black"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "official",
+      "source": "oppo",
+      "url": "https://www.oppo.com/my/accessories/watch-5/specs/",
+      "checked": "2026-12-06",
+      "note": "Read from OPPO Malaysia's specification page on 2026-12-06; anything the page does not state is left out."
+    },
+    "fields": {
+      "announced": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+        "checked": "2026-12-06",
+        "note": "Malaysian debut reported by Lowyat.NET on 5 December 2026; OPPO had announced the Malaysian launch a week earlier."
+      },
+      "released": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+        "checked": "2026-12-06",
+        "note": "Lowyat (5 December 2026): now available through OPPO's official online and offline channels."
+      },
+      "status": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+        "checked": "2026-12-06",
+        "note": "On sale in Malaysia from 5 December 2026 (Lowyat); OPPO Malaysia's page shows Buy now on 6 December."
+      },
+      "specs.battery.life_h": {
+        "class": "official",
+        "source": "oppo",
+        "url": "https://www.oppo.com/my/accessories/watch-5/specs/",
+        "checked": "2026-12-06",
+        "note": "Up to 7 days of standard use in Smart Mode; up to 3 days of heavy use, up to 10 days in Power Saver Mode. 351 mAh typical, 338 mAh rated."
+      },
+      "specs.build.weight_g": {
+        "class": "official",
+        "source": "oppo",
+        "url": "https://www.oppo.com/my/accessories/watch-5/specs/",
+        "checked": "2026-12-06",
+        "note": "Body about 25 g without the strap; about 42 g with the strap (Twinkle Purple) or 46 g (Mint Green, Cool Black)."
+      },
+      "specs.build.ip": {
+        "class": "official",
+        "source": "oppo",
+        "url": "https://www.oppo.com/my/accessories/watch-5/specs/",
+        "checked": "2026-12-06",
+        "note": "5ATM, IP69, IP69K."
+      }
+    }
+  },
+  "dataStatus": "compiled"
+}

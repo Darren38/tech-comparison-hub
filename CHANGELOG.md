@@ -1,5 +1,14 @@
 # Changelog
 
+## 6 December 2026
+
+
+Weekly update: this week's checked news and a review, and the OPPO Watch 5.
+
+- OPPO Watch 5 added: on sale in Malaysia since 5 December at RM599 (Mint Green, Cool Black) and RM699 (Twinkle Purple), with its specifications from OPPO Malaysia's own page and its official picture.
+- 7 news reports (iPhone Duo repair-part shortages, apps optimised for the iPhone Duo, iOS 27.3's Close to Lock for the iPhone Duo, new health features for the Galaxy Watch8 series, first sales of the HONOR Magic9 Pro Max in Malaysia, the OPPO Watch 5's Malaysian launch, a lower iPad mini price in China) and 1 review (OPPO Find X10) added to the checked documents.
+- The weekly check for new Malaysian launches no longer mistakes one brand's device for another's with the same model name (an "OPPO Watch 5" article had been matched to the Huawei Watch 5).
+
 ## 4 December 2026
 
 

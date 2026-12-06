@@ -50,9 +50,14 @@ def main() -> int:
     # a device's name without its brand word ("CMF by Nothing Buds Neo" -> "cmf buds neo"), as articles often leave it out
     names = [(d["id"], (words(d["name"]) - {"nothing", "samsung", "huawei", "apple", "google"}) or words(d["name"])) for d in devices]
 
+    # Version 46: a name without its brand word ("watch 5") must not match another brand's article ("Oppo Watch 5")
+    brands = {d["brand"] for d in devices}
+    parent = {"redmi": {"xiaomi"}, "poco": {"xiaomi"}, "iqoo": {"vivo"}}  # "Xiaomi Redmi ...", "vivo iQOO ..." still match
+    own = {d["id"]: {d["brand"]} | parent.get(d["brand"], set()) | words(d["name"]) for d in devices}
+
     def matches(text: str) -> list[str]:
         w = words(text)
-        hits = [i for i, n in names if n and n <= w and len(n) >= 2]
+        hits = [i for i, n in names if n and n <= w and len(n) >= 2 and not ((w & brands) - own[i])]
         return sorted(hits, key=lambda i: -len(dict(names)[i]))[:3]
 
     print(f"1. Malaysian launch headlines since {since} not matched to a hub device")

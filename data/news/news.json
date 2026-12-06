@@ -2373,5 +2373,140 @@
     ],
     "summary": "Mate X8 pre-orders are open in China at the same CNY 12,999 starting price as the Mate X7, with the standard model on sale from 4 December at 10:08; resellers were already offering orders above the list price.",
     "lang": "zh"
+  },
+  {
+    "id": "9to5mac-iphone-duo-repair-parts-shortage",
+    "kind": "news",
+    "type": "issue",
+    "source": "9to5mac",
+    "class": "news",
+    "title": "iPhone Duo repairs slowed by supply shortages of displays and more, per report",
+    "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/",
+    "published": "2026-12-02",
+    "accessed": "2026-12-06",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "durability"
+    ],
+    "summary": "Apple told retail staff that replacement inner screens and other iPhone Duo parts are short. Stores repair a cracked Duo when parts are in stock; otherwise they offer a replacement or new retail unit, and if none is available the customer waits for an ordered one (Bloomberg, via 9to5Mac). Phone stock itself has improved."
+  },
+  {
+    "id": "samsung-my-galaxy-watch8-one-ui-9-watch-health",
+    "kind": "official",
+    "type": "software-update",
+    "region": "MY",
+    "source": "samsung-newsroom-my",
+    "class": "official",
+    "title": "Samsung Expands Advanced Health Features to Galaxy Watch8 Series With One UI 9 Watch",
+    "url": "https://news.samsung.com/my/samsung-expands-advanced-health-features-to-galaxy-watch8-series-with-one-ui-9-watch",
+    "published": "2026-12-03",
+    "accessed": "2026-12-06",
+    "devices": [
+      "samsung-galaxy-watch8",
+      "samsung-galaxy-watch8-classic"
+    ],
+    "facets": [
+      "health",
+      "software"
+    ],
+    "summary": "One UI 9 Watch, rolling out since mid-November, brings the Galaxy Watch9's Vitals (five overnight readings checked against a personal baseline), Heart Health Score, Daily Cardio Load, Fitness Index and upgraded Sleep Coaching to the Watch8 and Watch8 Classic. Samsung Malaysia notes the upgraded Sleep Apnea feature is not supported in Malaysia for now."
+  },
+  {
+    "id": "macrumors-iphone-duo-400k-optimized-apps",
+    "kind": "news",
+    "type": "software-update",
+    "source": "macrumors",
+    "class": "news",
+    "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+    "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+    "published": "2026-12-03",
+    "accessed": "2026-12-06",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "Apple says more than 400,000 apps are now optimized for the iPhone Duo, up from 200,000 a few weeks earlier: apps built with the iOS 27.1 SDK or later, which fill the full width of both screens."
+  },
+  {
+    "id": "9to5mac-ios-27-3-iphone-duo-close-to-lock",
+    "kind": "news",
+    "type": "software-update",
+    "source": "9to5mac",
+    "class": "news",
+    "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
+    "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
+    "published": "2026-12-04",
+    "accessed": "2026-12-06",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "iOS 27.3, in beta, adds a Close to Lock setting (Display & Brightness) that locks the iPhone Duo when it is folded shut; by default it still stays unlocked. The update also brings a face unlock option, Reachability and attention awareness to the Duo."
+  },
+  {
+    "id": "technave-honor-magic9-pro-max-malaysia-first-sales",
+    "kind": "news",
+    "type": "availability",
+    "region": "MY",
+    "source": "technave",
+    "class": "news",
+    "title": "HONOR Magic9 Pro Max Goes on Sale Nationwide Alongside Sunway Pyramid Alpha Experience Store Grand Opening",
+    "url": "https://technave.com/gadget/HONOR-Magic9-Pro-Max-Goes-on-Sale-Nationwide-Alongside-Sunway-Pyramid-Alpha-Experience-Store-Grand-Opening-47873.html",
+    "published": "2026-12-04",
+    "accessed": "2026-12-06",
+    "devices": [
+      "honor-magic9-pro-max"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "First-day sales began across Malaysia after the pre-orders, at RM5,999 for the only version (512 GB; 24 GB RAM including 12 GB extended RAM), with a gift bundle HONOR values at RM2,410 (damage and screen protection, an extra year of warranty, two-year battery replacement). Sold at HONOR stores, Shopee, Lazada, TikTok Shop, Harvey Norman, Senheng, SenQ, Urban Republic and on telco instalment plans."
+  },
+  {
+    "id": "lowyat-oppo-watch-5-malaysia",
+    "kind": "news",
+    "type": "launch",
+    "region": "MY",
+    "source": "lowyat",
+    "class": "news",
+    "title": "OPPO Watch 5 Officially Debuts In Malaysia With UltraBurn Mode, 10-Day Battery Life",
+    "url": "https://www.lowyat.net/2026/410933/oppo-watch-5-malaysia/",
+    "published": "2026-12-05",
+    "accessed": "2026-12-06",
+    "devices": [
+      "oppo-watch-5"
+    ],
+    "facets": [
+      "battery",
+      "health",
+      "value"
+    ],
+    "summary": "On sale in Malaysia at RM599 (Mint Green, Cool Black) and RM699 (Twinkle Purple): a 1.85-inch AMOLED screen up to 3,000 nits, a 351 mAh battery for up to 7 days (10 in light use), IP69 and 5 ATM, and a new UltraBurn mode that suggests a personal fat-burning heart-rate range during workouts."
+  },
+  {
+    "id": "ithome-ipad-mini-a20-pro-china-subsidy-price",
+    "kind": "news",
+    "type": "price",
+    "region": "CN",
+    "source": "ithome",
+    "class": "news",
+    "title": "5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新",
+    "url": "https://www.ithome.com/1/037/683.htm",
+    "published": "2026-12-06",
+    "accessed": "2026-12-06",
+    "devices": [
+      "apple-ipad-mini-a20-pro"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "With China's national subsidy and a JD.com coupon, the iPad mini (A20 Pro) costs from CNY 4,499 for 128 GB instead of CNY 5,499; the education version is CNY 4,099, and a trade-in subsidy can take it to CNY 3,799.",
+    "lang": "zh"
   }
 ]

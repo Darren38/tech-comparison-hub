@@ -1,0 +1,55 @@
+[
+  {
+    "id": "fonearena-oppo-find-x10-review",
+    "kind": "review",
+    "source": "fonearena",
+    "class": "reviewer",
+    "title": "OPPO Find X10 Review: Flagship leap at a premium",
+    "url": "https://www.fonearena.com/blog/498084/oppo-find-x10-review.html",
+    "published": "2026-12-04",
+    "accessed": "2026-12-06",
+    "devices": [
+      "oppo-find-x10"
+    ],
+    "facets": [
+      "display",
+      "camera",
+      "battery",
+      "performance",
+      "value"
+    ],
+    "method": "Indian model (12 GB / 256 GB), used as the reviewer's main phone.",
+    "findings": [
+      {
+        "subject": "oppo-find-x10",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The base model now gets an LTPO 1-120 Hz 1.5K AMOLED; bright, with good colours, DC dimming above 70 nits and 3,840 Hz PWM below."
+      },
+      {
+        "subject": "oppo-find-x10",
+        "facet": "camera",
+        "stance": "positive",
+        "text": "The new 200 MP main camera gives detailed daylight photos and much better low-light shots than the Find X9; the 200 MP 2.8x periscope stays detailed up to about 30x."
+      },
+      {
+        "subject": "oppo-find-x10",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "The 8,000 mAh battery gave over 9.5 hours of screen-on time across two days of use; 80 W charging reaches 50 % in under half an hour and 100 % in just over an hour."
+      },
+      {
+        "subject": "oppo-find-x10",
+        "facet": "performance",
+        "stance": "positive",
+        "text": "The Dimensity 9600M ran Call of Duty, BGMI and Genshin Impact without frame drops; 85.4 % stability in 3DMark Wild Life Stress Test (Find X9: 90 %), with little throttling."
+      },
+      {
+        "subject": "oppo-find-x10",
+        "facet": "value",
+        "stance": "negative",
+        "text": "The price has almost doubled over the Find X9 (from Rs 1,39,999 in India), and the phone is heavier and thicker (216 g, 8.35 mm)."
+      }
+    ]
+  }
+]
