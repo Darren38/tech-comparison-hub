@@ -1,0 +1,175 @@
+{
+  "id": "iqoo-16s",
+  "name": "iQOO 16s",
+  "brand": "iqoo",
+  "category": "smartphone",
+  "series": "iQOO",
+  "form": "bar",
+  "status": "pre-order",
+  "announced": "2026-12-08",
+  "summary": "A smaller iQOO on the Snapdragon 8s Gen 4: 6.59-inch 144 Hz AMOLED screen, a 7,650 mAh battery with 90 W charging, and 50 MP main and 50 MP periscope cameras. Launched in Malaysia on 8 December 2026 from RM3,199 (pre-order, shipping from 16 December).",
+  "prices": [
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 3199,
+      "config": "8 GB / 256 GB",
+      "date": "2026-12-08",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2788",
+      "class": "official",
+      "accessed": "2026-12-09",
+      "note": "Normal price on vivo's Malaysian store; RM3,099 pre-order price at the 8 December launch (Nasi Lemak Tech), RM2,999 on the store on 9 December. Online only (iQOO Malaysia). Pre-order; shipping starts 16 December 2026 (vivo's store). Pre-order gifts include iQOO Buds and an extended warranty (Lowyat)."
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 3499,
+      "config": "12 GB / 256 GB",
+      "date": "2026-12-08",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2788",
+      "class": "official",
+      "accessed": "2026-12-09",
+      "note": "Normal price on vivo's Malaysian store; RM3,399 pre-order price at the 8 December launch (Nasi Lemak Tech), RM3,399 on the store on 9 December."
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1796115332596/f35a4ae5ea51692ce7bea9c6d085171c.png",
+    "page": "https://www.iqoo.com/my/products?choose=all",
+    "credit": "iQOO Malaysia",
+    "checked": "2026-12-09"
+  },
+  "specs": {
+    "display": {
+      "size_in": 6.59,
+      "type": "AMOLED",
+      "resolution": "2750 × 1260",
+      "refresh_hz": 144,
+      "peak_nits": 5000,
+      "ppi": 459
+    },
+    "platform": {
+      "chipset": "snapdragon-8s-gen-4",
+      "cpu": "8 cores; 1 × 3.21 GHz + 3 × 3.01 GHz + 2 × 2.8 GHz + 2 × 2.01 GHz"
+    },
+    "memory": {
+      "ram_gb": [
+        8,
+        12
+      ],
+      "storage_gb": [
+        256
+      ],
+      "ram_type": "LPDDR5X (8 GB); LPDDR5X Ultra (12 GB)",
+      "storage_type": "UFS 4.1",
+      "card": "No"
+    },
+    "battery": {
+      "capacity_mah": 7650,
+      "chemistry": "Li-ion battery"
+    },
+    "charging": {
+      "wired_w": 90,
+      "claim": "90W FlashCharge"
+    },
+    "camera": {
+      "rear": [
+        {
+          "role": "main",
+          "mp": 50,
+          "sensor": "OV50E"
+        },
+        {
+          "role": "periscope",
+          "mp": 50,
+          "sensor": "IMX882"
+        },
+        {
+          "role": "ultrawide",
+          "mp": 8
+        }
+      ],
+      "front": "32 MP, f/2.2"
+    },
+    "connectivity": {
+      "cellular": "5G",
+      "nfc": true,
+      "sim": "2 nano SIMs",
+      "bluetooth": "Bluetooth 6",
+      "usb": "USB-C",
+      "radio": "No",
+      "wifi": "2.4 GHz, 5 GHz, 6 GHz",
+      "positioning": "GPS, BeiDou, GLONASS, Galileo, QZSS"
+    },
+    "build": {
+      "dimensions": {
+        "height_mm": 157.37,
+        "width_mm": 74.91,
+        "depth_mm": 7.99
+      },
+      "weight_g": 206.0,
+      "ip": "IP68, IP69",
+      "back": "Glass"
+    },
+    "software": {
+      "launch_os": "OriginOS 7 (Android 17)"
+    },
+    "biometrics": {
+      "fingerprint": "3D ultrasonic single-point fingerprint sensor"
+    },
+    "misc": {
+      "colors": "Vector Grey, Shadow Black"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "official",
+      "source": "iqoo",
+      "url": "https://www.iqoo.com/my/products/param/iqoo-16s",
+      "checked": "2026-12-09",
+      "note": "Read from iQOO Malaysia's specification page on 2026-12-09; anything the page does not state is left out."
+    },
+    "fields": {
+      "announced": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
+        "checked": "2026-12-09",
+        "note": "Malaysian launch on 8 December 2026 (Lowyat and Nasi Lemak Tech); no earlier launch elsewhere was found."
+      },
+      "status": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2788",
+        "checked": "2026-12-09",
+        "note": "On pre-order on vivo's Malaysian store, shipping from 16 December 2026."
+      },
+      "specs.misc.colors": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2788",
+        "checked": "2026-12-09",
+        "note": "Vector Grey and Shadow Black on vivo's store (Nasi Lemak Tech agrees); iQOO's specification page calls the black one Alpha Black."
+      },
+      "specs.battery.capacity_mah": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16s",
+        "checked": "2026-12-09",
+        "note": "7,650 mAh typical; 7,480 mAh rated."
+      },
+      "specs.display.peak_nits": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16s",
+        "checked": "2026-12-09",
+        "note": "5,000 nits local peak; 1,800 nits high-brightness mode."
+      }
+    }
+  },
+  "dataStatus": "compiled"
+}

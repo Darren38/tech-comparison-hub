@@ -59,10 +59,14 @@
       "rear": [
         {
           "role": "main",
-          "mp": 32
+          "mp": 50
+        },
+        {
+          "role": "ultrawide",
+          "mp": 8
         }
       ],
-      "front": "50 MP",
+      "front": "32 MP, f/2.2",
       "front_detail": [
         "32 MP Front Camera"
       ]
@@ -123,6 +127,13 @@
         "class": "platform",
         "source": "platform",
         "note": "Calculated from resolution and screen size."
+      },
+      "specs.camera": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-15r",
+        "checked": "2026-12-09",
+        "note": "32 MP front; 50 MP main (f/1.88) and 8 MP wide-angle (f/2.2) rear cameras. Corrected on 2026-12-09: the front and rear values had been swapped when the page was first read."
       }
     }
   },

@@ -8,17 +8,20 @@
   "status": "released",
   "announced": "2026-09-29",
   "segment": "flagship",
-  "summary": "iQOO's 2026 flagship on the Snapdragon 8 Elite Extreme Gen 6, with a 2K 165 Hz Samsung display and an 8,400 mAh battery. Launched in China on 29 September 2026 and on sale there; iQOO has confirmed a Malaysian launch in November, price not announced yet.",
+  "summary": "iQOO's 2026 flagship on the Snapdragon 8 Elite Extreme Gen 6, with a 6.85-inch 2K 165 Hz AMOLED screen and three 50 MP rear cameras. Launched in China on 29 September 2026 and in Malaysia on 8 December 2026 from RM5,799 (pre-order, shipping from 16 December); the Malaysian version has an 8,300 mAh battery and 256 or 512 GB of storage.",
   "specs": {
     "display": {
       "size_in": 6.85,
       "type": "AMOLED (Samsung)",
       "resolution": "3168 × 1440",
       "refresh_hz": 165,
-      "peak_nits": 2800
+      "peak_nits": 2800,
+      "ppi": 508
     },
     "platform": {
-      "chipset": "snapdragon-8-elite-extreme-gen-6"
+      "chipset": "snapdragon-8-elite-extreme-gen-6",
+      "process": "2 nm",
+      "cpu": "8 cores; 2 × 5.01 GHz + 3 × 4.03 GHz + 3 × 3.74 GHz"
     },
     "memory": {
       "ram_gb": [
@@ -27,14 +30,15 @@
       ],
       "storage_gb": [
         256,
-        512,
-        1024
+        512
       ],
       "ram_type": "LPDDR5X Ultra Pro",
-      "storage_type": "UFS 4.1"
+      "storage_type": "UFS 4.1",
+      "card": "No"
     },
     "battery": {
-      "capacity_mah": 8400
+      "capacity_mah": 8300,
+      "chemistry": "Li-ion battery"
     },
     "charging": {
       "wired_w": 100,
@@ -63,19 +67,42 @@
       "front": "32 MP, f/2.2"
     },
     "build": {
-      "ip": "IP68, IP69"
+      "dimensions": {
+        "height_mm": 163.75,
+        "width_mm": 76.9,
+        "depth_mm": 8.55
+      },
+      "weight_g": 229.8,
+      "ip": "IP68, IP69",
+      "back": "Glass (Matrix Grey); Glass fiber (Alpha Black)"
     },
     "software": {
-      "launch_os": "Android 17"
+      "launch_os": "OriginOS 7 (Android 17)"
+    },
+    "connectivity": {
+      "cellular": "5G",
+      "nfc": true,
+      "sim": "2 nano SIMs",
+      "bluetooth": "Bluetooth 6.0",
+      "usb": "USB 3.2 Gen 1",
+      "radio": "No",
+      "wifi": "2.4 GHz, 5 GHz, 6 GHz",
+      "positioning": "GPS, BeiDou, GLONASS, Galileo, QZSS, NavIC"
+    },
+    "biometrics": {
+      "fingerprint": "3D ultrasonic single fingerprint sensor"
+    },
+    "misc": {
+      "colors": "Matrix (Grey), Alpha (Black)"
     }
   },
   "provenance": {
     "default": {
-      "class": "news",
-      "source": "soyacincau",
-      "url": "https://soyacincau.com/2026/10/05/iqoo-16-launch-this-november-will-this-be-malaysias-first-snapdragon-8-elite-gen-6-smartphone/",
-      "checked": "2026-11-01",
-      "note": "Specifications from SoyaCincau's report of iQOO's Malaysian launch announcement (5 October 2026)."
+      "class": "official",
+      "source": "iqoo",
+      "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+      "checked": "2026-12-09",
+      "note": "Read from iQOO Malaysia's specification page on 2026-12-09 (the Malaysian version); anything the page does not state comes from the sources named per field."
     },
     "fields": {
       "announced": {
@@ -97,21 +124,100 @@
         "source": "ithome",
         "url": "https://www.ithome.com/1/009/774.htm",
         "checked": "2026-11-03",
-        "note": "IT之家 (5 October 2026) reports the first-sale results in China, so it is on sale there; the exact first-sale date is not given."
+        "note": "IT之家 (5 October 2026) reports the first-sale results in China, so it is on sale there; the exact first-sale date is not given. Malaysian launch 8 December 2026 (Lowyat, Nasi Lemak Tech); pre-order in Malaysia, shipping from 16 December (vivo's store)."
+      },
+      "specs.camera": {
+        "class": "news",
+        "source": "soyacincau",
+        "url": "https://soyacincau.com/2026/10/05/iqoo-16-launch-this-november-will-this-be-malaysias-first-snapdragon-8-elite-gen-6-smartphone/",
+        "checked": "2026-11-01",
+        "note": "Specifications from SoyaCincau's report of iQOO's Malaysian launch announcement (5 October 2026). Kept for what iQOO Malaysia's page does not state."
+      },
+      "specs.charging.wireless_w": {
+        "class": "news",
+        "source": "soyacincau",
+        "url": "https://soyacincau.com/2026/10/05/iqoo-16-launch-this-november-will-this-be-malaysias-first-snapdragon-8-elite-gen-6-smartphone/",
+        "checked": "2026-11-01",
+        "note": "Specifications from SoyaCincau's report of iQOO's Malaysian launch announcement (5 October 2026). Kept for what iQOO Malaysia's page does not state."
+      },
+      "specs.display.type": {
+        "class": "news",
+        "source": "soyacincau",
+        "url": "https://soyacincau.com/2026/10/05/iqoo-16-launch-this-november-will-this-be-malaysias-first-snapdragon-8-elite-gen-6-smartphone/",
+        "checked": "2026-11-01",
+        "note": "Specifications from SoyaCincau's report of iQOO's Malaysian launch announcement (5 October 2026). Kept for what iQOO Malaysia's page does not state."
+      },
+      "specs.battery.capacity_mah": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+        "checked": "2026-12-09",
+        "note": "8,300 mAh typical (8,070 mAh rated) for the Malaysian version; the China version has 8,400 mAh."
+      },
+      "specs.memory.storage_gb": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+        "checked": "2026-12-09",
+        "note": "Malaysia: 16 GB + 512 GB, and 12 GB + 512 GB or 256 GB online only; China also has 1 TB."
+      },
+      "specs.build.weight_g": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+        "checked": "2026-12-09",
+        "note": "229.8 g in Matrix Grey, 222.5 g in Alpha Black (8.30 mm thick)."
+      },
+      "specs.display.ppi": {
+        "class": "official",
+        "source": "iqoo",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+        "checked": "2026-12-09",
+        "note": "508 PPI, as iQOO Malaysia states."
       }
-    }
-  },
-  "availability": {
-    "MY": {
-      "status": "not-launched",
-      "checked": "2026-11-29",
-      "source": "lowyat",
-      "url": "https://www.lowyat.net/2026/410387/iqoo-16-series-8-december/",
-      "note": "Launching in Malaysia on 8 December 2026, with RM1 pre-bookings until 7 December (Lowyat); price not announced yet."
     }
   },
   "dataStatus": "compiled",
   "prices": [
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 5799,
+      "config": "12 GB / 256 GB",
+      "date": "2026-12-08",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2787",
+      "class": "official",
+      "accessed": "2026-12-09",
+      "note": "Normal price on vivo's Malaysian store; RM5,599 pre-order price at the 8 December launch (Nasi Lemak Tech), RM5,499 on the store on 9 December. Online only (iQOO Malaysia). Pre-order; shipping starts 16 December 2026 (vivo's store). Pre-order gifts include iQOO Buds and an extended warranty (Lowyat)."
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 6199,
+      "config": "12 GB / 512 GB",
+      "date": "2026-12-08",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2787",
+      "class": "official",
+      "accessed": "2026-12-09",
+      "note": "Normal price on vivo's Malaysian store; RM5,999 pre-order price at the 8 December launch (Nasi Lemak Tech), RM5,899 on the store on 9 December. Online only (iQOO Malaysia)."
+    },
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 6599,
+      "config": "16 GB / 512 GB",
+      "date": "2026-12-08",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2787",
+      "class": "official",
+      "accessed": "2026-12-09",
+      "note": "Normal price on vivo's Malaysian store; RM6,399 pre-order price at the 8 December launch (Nasi Lemak Tech), RM6,399 on the store on 9 December."
+    },
     {
       "region": "CN",
       "currency": "CNY",

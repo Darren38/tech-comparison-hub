@@ -1,5 +1,16 @@
 # Changelog
 
+## 9 December 2026
+
+
+Weekly update: the iQOO 16 series in Malaysia, and a new test that presses every button on the site.
+
+- iQOO 16s added: launched in Malaysia on 8 December from RM3,199 (8 GB / 256 GB) and RM3,499 (12 GB / 256 GB), on pre-order and shipping from 16 December, with its specifications from iQOO Malaysia's own page and its official picture.
+- iQOO 16: Malaysian prices (RM5,799, RM6,199 and RM6,599 on vivo's Malaysian store) and the Malaysian version's details from iQOO Malaysia's page: an 8,300 mAh battery (8,400 mAh in China), 256 or 512 GB, weight, size and connections.
+- iQOO 15R: its front and rear cameras had been swapped; it has a 32 MP front camera and 50 MP + 8 MP rear cameras.
+- A new test presses every button, link, tab and menu on 22 kinds of page, in English and Chinese on a computer screen and in English on a phone screen, and fails on any script error, "undefined" or "NaN" on screen, a blank page or a link to a missing page. It runs on GitHub in eight parts side by side before each release and every week.
+- The weekly check for new Malaysian launches now matches a model number written apart or together ("X Fold 6" and "X Fold6").
+
 ## 6 December 2026
 
 

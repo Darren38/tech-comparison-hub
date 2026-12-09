@@ -39,6 +39,17 @@ def words(s: str) -> set[str]:
     return {w.rstrip("+") for w in re.findall(r"[a-z0-9+]+", s.lower())} - FILLER
 
 
+def text_words(s: str) -> set[str]:
+    """Words of an article title or address, with model numbers both joined and apart (Version 47: "vivo-x-fold-6"
+    missed the hub's "X Fold6"): "fold 6" also gives "fold6", and "fold6" also gives "fold" and "6" (only
+    letters-then-number words are split)."""
+    raw = [w.rstrip("+") for w in re.findall(r"[a-z0-9+]+", s.lower())]
+    out = set(raw)
+    out |= {a + b for a, b in zip(raw, raw[1:]) if a.isalpha() and b.isdigit()}
+    out |= {p for w in raw if re.fullmatch(r"[a-z]+\d+", w) for p in re.findall(r"[a-z]+|\d+", w)}  # not "5g", "16s", "x9b"
+    return out - FILLER
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split(chr(10))[0])
     ap.add_argument("--headlines", default=str(ROOT / "live" / "headlines.json"))
@@ -56,7 +67,7 @@ def main() -> int:
     own = {d["id"]: {d["brand"]} | parent.get(d["brand"], set()) | words(d["name"]) for d in devices}
 
     def matches(text: str) -> list[str]:
-        w = words(text)
+        w = text_words(text)
         hits = [i for i, n in names if n and n <= w and len(n) >= 2 and not ((w & brands) - own[i])]
         return sorted(hits, key=lambda i: -len(dict(names)[i]))[:3]
 
