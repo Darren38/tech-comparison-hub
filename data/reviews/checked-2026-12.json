@@ -51,5 +51,159 @@
         "text": "The price has almost doubled over the Find X9 (from Rs 1,39,999 in India), and the phone is heavier and thicker (216 g, 8.35 mm)."
       }
     ]
+  },
+  {
+    "id": "lowyat-xiaomi-18-pro-max-review",
+    "kind": "review",
+    "source": "lowyat",
+    "class": "reviewer",
+    "title": "Xiaomi 18 Pro Max Review: Gotta Love That Dual 200MP Leica Setup",
+    "url": "https://www.lowyat.net/2026/411045/xiaomi-18-pro-max-review/",
+    "published": "2026-12-08",
+    "accessed": "2026-12-10",
+    "devices": [
+      "xiaomi-18-pro-max"
+    ],
+    "facets": [
+      "battery",
+      "camera",
+      "thermals",
+      "display",
+      "value"
+    ],
+    "method": "Malaysian unit on a two-week loan, used as the reviewer's daily phone.",
+    "findings": [
+      {
+        "subject": "xiaomi-18-pro-max",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "The 7,050 mAh battery averaged about two and a half days per charge as a daily phone; the reviewer struggled to run it into single digits within 24 hours."
+      },
+      {
+        "subject": "xiaomi-18-pro-max",
+        "facet": "camera",
+        "stance": "positive",
+        "text": "The two 200 MP Leica cameras give vivid but accurate colour and very good black-and-white shots, and stay strong in low light with little smudging."
+      },
+      {
+        "subject": "xiaomi-18-pro-max",
+        "facet": "thermals",
+        "stance": "negative",
+        "text": "Taking many 200 MP photos in quick succession heated the top-left of the phone quickly and twice forced it into a reboot."
+      },
+      {
+        "subject": "xiaomi-18-pro-max",
+        "facet": "display",
+        "stance": "neutral",
+        "text": "The 6.9-inch main screen is sharp and punchy; the 2.9-inch rear screen felt like a novelty, mainly useful for framing selfies with the main cameras."
+      },
+      {
+        "subject": "xiaomi-18-pro-max",
+        "facet": "value",
+        "stance": "positive",
+        "text": "At RM5,999 the reviewer calls it expensive but a bargain next to a full Leica camera, and recommends it."
+      }
+    ]
+  },
+  {
+    "id": "ifanr-huawei-mate-90-air-review",
+    "kind": "review",
+    "source": "ifanr",
+    "class": "reviewer",
+    "lang": "zh",
+    "title": "华为 Mate 90 Air 体验：4499 元起，最大的升级藏在名字里",
+    "url": "https://www.ifanr.com/1699805",
+    "published": "2026-12-06",
+    "accessed": "2026-12-10",
+    "devices": [
+      "huawei-mate-90-air"
+    ],
+    "facets": [
+      "display",
+      "build",
+      "audio",
+      "battery",
+      "performance",
+      "value"
+    ],
+    "method": "Hands-on review of the Chinese model.",
+    "findings": [
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The 7-inch screen makes floating windows and split screen almost as comfortable as on a foldable, while staying thin and light."
+      },
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "build",
+        "stance": "positive",
+        "text": "At 208 g and about 6.6 mm, with curved front and back, it is among the best-feeling phones of the year; but the USB-C opening has no chamfer and can feel sharp, and there is no eSIM."
+      },
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "audio",
+        "stance": "positive",
+        "text": "Symmetric top and bottom speakers sound bigger than the thin body suggests."
+      },
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "The 6,500 mAh battery with the full Kirin 9020 lasts two days without special care."
+      },
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "performance",
+        "stance": "neutral",
+        "text": "Hardware barely changes from the Mate 70 Air; the main upgrade is the full Kirin 9020 instead of the 9020A/B, with better CPU and GPU results."
+      },
+      {
+        "subject": "huawei-mate-90-air",
+        "facet": "value",
+        "stance": "positive",
+        "text": "From CNY 4,499 for 12 GB / 256 GB with the national subsidy, it is the cheapest way into the Mate 90 series, with the same design and fast system updates."
+      }
+    ]
+  },
+  {
+    "id": "9to5mac-apple-watch-se-3-vs-series-12",
+    "kind": "analysis",
+    "source": "9to5mac",
+    "class": "reviewer",
+    "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+    "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+    "published": "2026-12-06",
+    "accessed": "2026-12-10",
+    "devices": [
+      "apple-watch-se-3",
+      "apple-watch-series-12"
+    ],
+    "facets": [
+      "health",
+      "battery",
+      "value"
+    ],
+    "method": "Buying guide by 9to5Mac's editor, who has used the Series 12 for two months.",
+    "findings": [
+      {
+        "subject": "apple-watch-series-12",
+        "facet": "health",
+        "stance": "positive",
+        "text": "The new Health Sensing System reads heart rate every five seconds (SE 3 and older models: every five minutes) and adds a readiness score; the editor calls it the best Apple Watch for most people."
+      },
+      {
+        "subject": "apple-watch-se-3",
+        "facet": "battery",
+        "stance": "neutral",
+        "text": "Rated at 18 hours, or 32 hours in Low Power Mode, with fast charging from 0 to 80 % in 45 minutes."
+      },
+      {
+        "subject": "apple-watch-se-3",
+        "facet": "value",
+        "stance": "positive",
+        "text": "Under US$200 with an always-on display, sleep apnea notifications and temperature sensing, it stays the best start for people new to Apple Watch."
+      }
+    ]
   }
 ]

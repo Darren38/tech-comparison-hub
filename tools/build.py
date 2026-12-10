@@ -43,7 +43,8 @@ OFFICIAL_IMAGE_HOSTS = {"images.samsung.com", "cdsassets.apple.com", "www.apple.
                         "www.oppo.com", "image01.oppo.com", "asia-exstatic-vivofs.vivo.com", "asia-exstatic.vivo.com", "www.iqoo.com",
                         "dlcdnwebimgs.asus.com", "global.redmagic.gg", "static2.realme.net", "image01.realme.net", "static.realme.net",
                         "www.oneplus.com", "cn-exstatic-vivofs.iqoo.com", "oasis.opstatics.com", "img.global.news.samsung.com", "static.realme.net",
-                        "assets.motorola.com"}  # Version 29: Motorola
+                        "assets.motorola.com",  # Version 29: Motorola
+                        "cdn.cnbj0.fds.api.mi-img.com"}  # Version 48: Xiaomi store pictures
 # Makers whose store runs on a shared CDN: only that maker's own folder counts (Nothing's Shopify store).
 OFFICIAL_IMAGE_PREFIXES = ("https://cdn.shopify.com/s/files/1/0585/2479/5086/",)
 

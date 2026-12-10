@@ -1,5 +1,15 @@
 # Changelog
 
+## 10 December 2026
+
+
+Weekly update: this week's checked news and reviews, the Xiaomi 18, and a stricter, better balanced button test.
+
+- Xiaomi 18 added: launched and on sale in China on 10 December from CNY 5,499 (12 GB / 256 GB) to CNY 7,499 (16 GB / 1 TB), with the specifications two launch reports agree on, its memory versions, colours and software from Xiaomi's own store, and its official picture.
+- 9 news reports: the Xiaomi 18 launch and its China prices, AirDrop for the Nothing Phone (3), a heart-rate fault on some Pixel Watch 2 units after updates ended, iPhone Duo stock in US stores, the REDMAGIC 12 Pro Skyfrost colour, the Motorola Signature 27 in India, Huawei Mate 90 series sales, and the iQOO 16 and 16s Malaysian launch offers.
+- 3 reviews: the Xiaomi 18 Pro Max (Lowyat.NET), the Huawei Mate 90 Air (ifanr) and an Apple Watch SE 3 vs Series 12 buying guide (9to5Mac).
+- The every-button test now fails a page that does not finish drawing (before, a slow page could pass with nothing pressed), presses each link address once per page, keeps going when a press opens a page that fails to load, and shares the work evenly between its eight parts.
+
 ## 9 December 2026
 
 

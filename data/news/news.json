@@ -2508,5 +2508,179 @@
     ],
     "summary": "With China's national subsidy and a JD.com coupon, the iPad mini (A20 Pro) costs from CNY 4,499 for 128 GB instead of CNY 5,499; the education version is CNY 4,099, and a trade-in subsidy can take it to CNY 3,799.",
     "lang": "zh"
+  },
+  {
+    "id": "fonearena-xiaomi-18-launch",
+    "kind": "news",
+    "type": "launch",
+    "source": "fonearena",
+    "class": "news",
+    "title": "Xiaomi 18 with 6.4″ 1.5K 120Hz AMOLED display, Snapdragon 8 Elite Gen 6, Dual 200MP cameras, 7250mAh battery announced",
+    "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+    "published": "2026-12-10",
+    "accessed": "2026-12-10",
+    "devices": [
+      "xiaomi-18"
+    ],
+    "facets": [
+      "camera",
+      "battery",
+      "value"
+    ],
+    "summary": "Xiaomi launched the standard Xiaomi 18 in China: a 6.4-inch LTPO OLED (1-120 Hz, 4,000 nits peak), the 2 nm Snapdragon 8 Elite Gen 6, a 7,250 mAh silicon-carbon battery, and two 200 MP Leica cameras (a 1/1.28-inch main and a 1/1.56-inch 75 mm periscope with 3.2x optical zoom) plus a 50 MP ultrawide. China prices run from CNY 5,499 (12 GB / 256 GB) to CNY 7,499 (16 GB / 1 TB), and it is already on sale there."
+  },
+  {
+    "id": "ithome-xiaomi-18-launch-prices",
+    "kind": "news",
+    "type": "price",
+    "source": "ithome",
+    "class": "news",
+    "title": "小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起",
+    "url": "https://www.ithome.com/1/040/111.htm",
+    "published": "2026-12-10",
+    "accessed": "2026-12-10",
+    "devices": [
+      "xiaomi-18"
+    ],
+    "facets": [
+      "value",
+      "camera"
+    ],
+    "summary": "IT之家's launch report gives the Xiaomi 18's China list prices (CNY 5,499 / 5,999 / 6,499 / 7,499) and the first-sale offers: CNY 4,999 for 12 GB / 256 GB with the national subsidy, CNY 5,799 (or 5,299 with the subsidy) for 12 GB / 512 GB, and CNY 6,299 for 16 GB / 512 GB. Xiaomi rates the 7,250 mAh battery at 18.5 hours in its days-of-use test and at least 80 % capacity after 2,000 cycles.",
+    "lang": "zh"
+  },
+  {
+    "id": "9to5google-nothing-phone-3-airdrop",
+    "kind": "news",
+    "type": "software-update",
+    "source": "9to5google",
+    "class": "news",
+    "title": "Nothing Phone (3) is the latest Android phone to get AirDrop support",
+    "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update/",
+    "published": "2026-12-09",
+    "accessed": "2026-12-10",
+    "devices": [
+      "nothing-phone-3"
+    ],
+    "facets": [
+      "connectivity",
+      "software"
+    ],
+    "summary": "An update rolling out from 9 December lets the Nothing Phone (3) swap files with iPhones, iPads and Macs through AirDrop inside Google's Quick Share, in both directions; the Apple device has to be set to AirDrop 'Everyone'. No other Nothing phone gets it yet."
+  },
+  {
+    "id": "9to5google-pixel-watch-2-heart-rate-bug",
+    "kind": "news",
+    "type": "issue",
+    "source": "9to5google",
+    "class": "news",
+    "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
+    "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug/",
+    "published": "2026-12-08",
+    "accessed": "2026-12-10",
+    "devices": [
+      "google-pixel-watch-2"
+    ],
+    "facets": [
+      "health",
+      "software"
+    ],
+    "summary": "Several Pixel Watch 2 owners report that heart-rate detection has stopped working; a reset fixed it only briefly for one of them. Google's three-year update window for the watch ended in October 2026, so a fix by update is unlikely."
+  },
+  {
+    "id": "9to5mac-iphone-duo-us-pickup-stock",
+    "kind": "news",
+    "type": "availability",
+    "source": "9to5mac",
+    "class": "news",
+    "title": "iPhone Duo now available for pickup at nearly every US Apple Store",
+    "url": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/",
+    "published": "2026-12-09",
+    "accessed": "2026-12-10",
+    "devices": [
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "On 9 December, 266 of 269 US Apple Stores tracked by PickupChecker listed at least one iPhone Duo for pickup; Star White was far easier to find than Night Sky. Online orders were still quoted for delivery around 22 December."
+  },
+  {
+    "id": "fonearena-redmagic-12-pro-skyfrost",
+    "kind": "news",
+    "type": "launch",
+    "source": "fonearena",
+    "class": "news",
+    "title": "REDMAGIC 12 Pro Skyfrost Edition announced",
+    "url": "https://www.fonearena.com/blog/498311/redmagic-12-pro-skyfrost-edition-features.html",
+    "published": "2026-12-08",
+    "accessed": "2026-12-10",
+    "devices": [
+      "redmagic-12-pro"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "REDMAGIC adds a Skyfrost colour to the REDMAGIC 12 Pro alongside Nightfreeze and Subzero, with the same hardware. Global orders open on 14 December 2026 in all supported regions except Brazil; orders from 14 to 21 December get a free 80 W charger."
+  },
+  {
+    "id": "fonearena-motorola-signature-27-india",
+    "kind": "news",
+    "type": "launch",
+    "source": "fonearena",
+    "class": "news",
+    "title": "motorola Signature 27 with 6.78″ 1.5K 120Hz AMOLED display, Snapdragon 8 Elite Extreme Gen 6 SoC launched in India",
+    "url": "https://www.fonearena.com/blog/498379/motorola-signature-27-price-india-specifications.html",
+    "published": "2026-12-09",
+    "accessed": "2026-12-10",
+    "devices": [
+      "motorola-signature-27"
+    ],
+    "facets": [
+      "battery",
+      "software"
+    ],
+    "summary": "Motorola launched the Signature 27 in India with the Snapdragon 8 Elite Extreme Gen 6, up to 16 GB RAM and 512 GB storage, and a 7,000 mAh silicon-carbon battery. Motorola promises 7 Android upgrades and 7 years of security updates, and lists GrapheneOS support."
+  },
+  {
+    "id": "ithome-huawei-mate-90-series-sales",
+    "kind": "news",
+    "type": "analysis",
+    "source": "ithome",
+    "class": "news",
+    "title": "今年下半年唯二达成百万激活国产旗舰，曝华为 Mate 90 系列手机最新销量约 105.31 万台",
+    "url": "https://www.ithome.com/1/038/092.htm",
+    "published": "2026-12-07",
+    "accessed": "2026-12-10",
+    "devices": [
+      "huawei-mate-90",
+      "huawei-mate-90-pro",
+      "huawei-mate-90-pro-max"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "A blogger who tracks China's phone market puts Huawei Mate 90 series sales at about 1.05 million units by the week of 23-29 November 2026, two months after launch. These are unofficial figures, not numbers from Huawei.",
+    "lang": "zh"
+  },
+  {
+    "id": "technave-iqoo-16-16s-malaysia-launch",
+    "kind": "news",
+    "type": "price",
+    "region": "MY",
+    "source": "technave",
+    "class": "news",
+    "title": "iQOO 16 and iQOO 16s Launch in Malaysia Starting from RM5,799 and RM3,199, Respectively",
+    "url": "https://technave.com/gadget/iQOO-16-and-iQOO-16s-Launch-in-Malaysia-Starting-from-RM5-799-and-RM3-199-Respectively-47882.html",
+    "published": "2026-12-08",
+    "accessed": "2026-12-10",
+    "devices": [
+      "iqoo-16",
+      "iqoo-16s"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "The iQOO 16 starts at RM5,799 and the iQOO 16s at RM3,199 in Malaysia. Pre-orders from 8 to 17 December 2026 include a RM200 (16) or RM100 (16s) discount plus free accessories, an extra year of warranty and three months of Google AI Pro. Both are rated IP68 and IP69."
   }
 ]

@@ -1,0 +1,197 @@
+{
+  "id": "xiaomi-18",
+  "name": "Xiaomi 18",
+  "brand": "xiaomi",
+  "category": "smartphone",
+  "series": "Xiaomi",
+  "form": "bar",
+  "status": "released",
+  "announced": "2026-12-10",
+  "released": "2026-12-10",
+  "segment": "flagship",
+  "aliases": [
+    "Xiaomi18",
+    "小米18"
+  ],
+  "summary": "Compact 6.4-inch flagship with the Snapdragon 8 Elite Gen 6, two 200 MP Leica cameras (main and 3.2x periscope) and a 7,250 mAh battery. Launched and on sale in China on 10 December 2026, from CNY 5,499.",
+  "highlights": [
+    "Snapdragon 8 Elite Gen 6",
+    "200 MP main + 200 MP periscope (Leica)",
+    "7,250 mAh battery",
+    "6.4-inch LTPO OLED, 4,000 nits"
+  ],
+  "prices": [
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 5499,
+      "config": "12 GB / 256 GB",
+      "date": "2026-12-10",
+      "type": "launch",
+      "source": "fonearena",
+      "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+      "class": "news",
+      "accessed": "2026-12-10"
+    },
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 5999,
+      "config": "12 GB / 512 GB",
+      "date": "2026-12-10",
+      "type": "launch",
+      "source": "fonearena",
+      "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+      "class": "news",
+      "accessed": "2026-12-10"
+    },
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 6499,
+      "config": "16 GB / 512 GB",
+      "date": "2026-12-10",
+      "type": "launch",
+      "source": "fonearena",
+      "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+      "class": "news",
+      "accessed": "2026-12-10"
+    },
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 7499,
+      "config": "16 GB / 1 TB",
+      "date": "2026-12-10",
+      "type": "launch",
+      "source": "fonearena",
+      "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+      "class": "news",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1796799892.71248640.png",
+    "page": "https://www.mi.com/shop/buy/detail?product_id=25971",
+    "credit": "Xiaomi",
+    "checked": "2026-12-10"
+  },
+  "specs": {
+    "display": {
+      "size_in": 6.4,
+      "type": "LTPO OLED",
+      "refresh_hz": 120,
+      "peak_nits": 4000
+    },
+    "platform": {
+      "chipset": "snapdragon-8-elite-gen-6"
+    },
+    "battery": {
+      "capacity_mah": 7250,
+      "chemistry": "Silicon-carbon"
+    },
+    "camera": {
+      "rear": [
+        {
+          "role": "main",
+          "mp": 200,
+          "sensor": "1/1.28\""
+        },
+        {
+          "role": "periscope",
+          "mp": 200,
+          "sensor": "1/1.56\"",
+          "zoom_x": 3.2,
+          "focal_mm": 75
+        },
+        {
+          "role": "ultrawide",
+          "mp": 50
+        }
+      ],
+      "zoom_optical_x": 3.2
+    },
+    "memory": {
+      "ram_gb": [
+        12,
+        16
+      ],
+      "storage_gb": [
+        256,
+        512,
+        1024
+      ]
+    },
+    "connectivity": {
+      "cellular": "5G"
+    },
+    "software": {
+      "launch_os": "HyperOS 4"
+    },
+    "misc": {
+      "colors": "White, Black, Ice Purple"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "news",
+      "source": "fonearena",
+      "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
+      "checked": "2026-12-10",
+      "note": "Launch reports by FoneArena and IT之家 (10 December 2026); only values both state are recorded. FoneArena also lists 100 W wired / 50 W wireless charging, 200 g and 151.8 × 72 × 8.41 mm, left out until a second source or Xiaomi's page confirms them."
+    },
+    "fields": {
+      "status": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "Xiaomi's China store sells all four versions on 10 December 2026; FoneArena reports it already on sale in China."
+      },
+      "released": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "On sale on Xiaomi's China store from launch day, 10 December 2026."
+      },
+      "specs.memory.ram_gb": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "Versions on Xiaomi's store: 12GB+256GB, 12GB+512GB, 16GB+512GB, 16GB+1024GB."
+      },
+      "specs.memory.storage_gb": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "Versions on Xiaomi's store: 12GB+256GB, 12GB+512GB, 16GB+512GB, 16GB+1024GB."
+      },
+      "specs.software.launch_os": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "Xiaomi's store lists Xiaomi HyperOS 4 (小米澎湃OS4)."
+      },
+      "specs.misc.colors": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "checked": "2026-12-10",
+        "note": "Xiaomi's store: 白色 (White), 黑色 (Black), 碎冰紫 (Ice Purple)."
+      },
+      "specs.battery.capacity_mah": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/1/040/111.htm",
+        "checked": "2026-12-10",
+        "note": "7,250 mAh Xiaomi Jinshajiang battery, 28 % silicon content (IT之家 and FoneArena)."
+      }
+    }
+  },
+  "dataStatus": "compiled"
+}

@@ -6,6 +6,9 @@
 // (a press can add, remove or reorder them); a press that leaves the page or changes a setting is undone by opening
 // the page again. Buttons that start the AI download (a large file) are left alone, as are links to other websites
 // (the link check covers those).
+// Version 48: a page must finish drawing (heading shown, at least 5 controls) or it fails - before, a page still loading
+// could pass with nothing pressed; a plain link is pressed once per address on a page; the parts are balanced by cost;
+// a press that leaves a page unreadable is reported instead of stopping the run; each page's time is printed.
 const [port, base, part = '1/1', ...only] = process.argv.slice(2);
 const [partK, partN] = part.split('/').map(Number);
 const tabs = await (await fetch(`http://127.0.0.1:${port}/json`)).json();
@@ -51,8 +54,18 @@ const ROUTES = only.length ? only : [
   '#/charts?tab=cpu', '#/charts?tab=battery', '#/source/soyacincau', '#/brand/samsung',
 ];
 const PASSES = [{ lang: 'en', width: 1366 }, { lang: 'zh', width: 1366 }, { lang: 'en', width: 390 }];
-// pass-major order spreads the slow pages (device pages, news) evenly over the parts
-const units = PASSES.flatMap((p) => ROUTES.map((route) => ({ ...p, route }))).filter((_, i) => i % partN === partK - 1);
+// Version 48: the parts share the work by measured cost (before: every n-th page, which left two parts at 14 min and six
+// at 34-36). Cost of a page = link addresses it opens + its other controls + 8 for opening it, averaged over the three
+// passes (counted 10 Dec 2026); a route without a number counts as 60. Biggest first, each to the lightest part, so
+// every runner gets the same pages each time.
+const COST = { '#/devices': 160, '#/devices/smartphone?sort=price': 336, '#/devices/tablet': 196, '#/device/samsung-galaxy-s26-ultra': 115, '#/device/apple-iphone-duo': 88, '#/device/apple-ipad-pro-13-m5': 71, '#/device/xiaomi-watch-s3': 62, '#/compare': 43, '#/compare/samsung-galaxy-s26-ultra,apple-iphone-18-pro-max': 104, '#/chipsets': 212, '#/chipset/dimensity-8400': 36, '#/search?q=galaxy%20s26': 65, '#/news': 179, '#/reviews': 89, '#/methodology': 116, '#/coverage': 397, '#/charts?tab=cpu': 242, '#/charts?tab=battery': 125, '#/source/soyacincau': 101, '#/brand/samsung': 233, '#/': 132, '#/device/redmi-buds-6': 63 };
+const ALL = PASSES.flatMap((p) => ROUTES.map((route) => ({ ...p, route })));
+const load = Array(partN).fill(0), mine = [];
+ALL.map((u, i) => ({ i, c: COST[u.route] ?? 60 })).sort((a, b) => b.c - a.c || a.i - b.i).forEach(({ i, c }) => {
+  let k = 0; for (let j = 1; j < partN; j++) if (load[j] < load[k]) k = j;
+  load[k] += c; if (k === partK - 1) mine.push(i);
+});
+const units = mine.sort((a, b) => a - b).map((i) => ALL[i]);
 
 await send('Page.enable'); await send('Runtime.enable'); await send('Log.enable');
 await send('Page.setDownloadBehavior', { behavior: 'deny' }).catch(() => {});
@@ -72,29 +85,43 @@ const LIST = `(() => {
 const KEY = (el) => `((el) => (el.tagName + ' ' + (el.getAttribute('data-action') || el.getAttribute('href') || '') + ' ' + (el.getAttribute('aria-label') || el.textContent || el.value || '')).replace(/\\s+/g, ' ').trim().slice(0, 70))(${el})`;
 const state = `location.hash + '|' + localStorage.getItem('tch-lang') + '|' + localStorage.getItem('tch.mode.v1') + '|' + localStorage.getItem('tch.theme.v1')`;
 
-let fails = 0, pressed = 0, pagesDone = 0;
+let fails = 0, pressed = 0, pagesDone = 0, prefScript = null;
+const MIN_CONTROLS = 5; // every page has at least the menu, search, language and theme buttons
 const fail = (where, what, msgs) => { fails++; console.log(`FAIL  [${where}] ${what}${msgs.length ? ' — ' + msgs.join(' | ') : ''}`); };
 const t0 = Date.now();
 
 for (const u of units) {
   const where = `${u.lang} ${u.width} ${u.route}`;
+  const tu = Date.now();
   const prefs = `localStorage.setItem('tch-lang','${u.lang}'); localStorage.setItem('tch.mode.v1', JSON.stringify('detailed')); localStorage.setItem('tch.theme.v1', JSON.stringify('light')); 1`;
   await send('Emulation.setDeviceMetricsOverride', { width: u.width, height: u.width < 600 ? 844 : 900, deviceScaleFactor: 1, mobile: u.width < 600 });
+  // the settings are written before the site's own scripts run, so the page opens in one load and draws in the
+  // pass's language (before: load the site, write the settings, change the address - a page still loading then
+  // drew nothing and the test pressed nothing on it)
   const open = async () => {
+    if (prefScript) await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: prefScript });
+    prefScript = (await send('Page.addScriptToEvaluateOnNewDocument', { source: `try { ${prefs} } catch (e) {}` })).result?.identifier;
     await send('Page.navigate', { url: 'about:blank' }); await sleep(100);
-    await send('Page.navigate', { url: base }); await sleep(200); await ev(prefs); // settings live on the site's origin
-    await send('Page.navigate', { url: base + u.route }); await settle(6000);
+    await send('Page.navigate', { url: base + u.route }); await settle(15000);
+    return ev(`!!document.querySelector('main h1')`);
   };
   errors = [];
-  await open();
+  const drawn = await open();
   if (errors.length) fail(where, 'opening the page', errors.splice(0));
+  if (!drawn) { fail(where, 'the page did not finish drawing in 15 s', []); continue; }
   const home = await ev(state);
   const done = new Set(); let count = 0, reopen = 0;
-  for (let guard = 0; guard < 400; guard++) {
+  for (let guard = 0; guard < 700; guard++) { // the biggest page (coverage) has about 390 controls
     // the first control not pressed yet, looked up afresh
     const next = await ev(`(() => { const done = new Set(${JSON.stringify([...done])}); const list = ${LIST};
       const seen = new Map(); // the same label twice on a page: "#0", "#1" in page order
-      for (let i = 0; i < list.length; i++) { const b = ${KEY('list[i]')}; const n = seen.get(b) || 0; seen.set(b, n + 1); const k = b + ' #' + n; if (!done.has(k)) return { i, k }; }
+      for (let i = 0; i < list.length; i++) {
+        const el = list[i];
+        // a plain link to an address already pressed on this page leads to the same page: pressed once per address
+        // (news cards link the same device many times); links with an action of their own are pressed one by one
+        if (el.tagName === 'A' && !el.hasAttribute('data-action') && !el.hasAttribute('onclick')) { const k = 'A ' + el.getAttribute('href'); if (!done.has(k)) return { i, k }; continue; }
+        const b = ${KEY('el')}; const n = seen.get(b) || 0; seen.set(b, n + 1); const k = b + ' #' + n; if (!done.has(k)) return { i, k };
+      }
       return null; })()`);
     if (!next || typeof next !== 'object') break;
     done.add(next.k); count++;
@@ -110,6 +137,9 @@ for (const u of units) {
       const missing = /^(Page not found|页面未找到|找不到页面)$/.test((document.querySelector('main h1.state__title')?.innerText || '').trim());
       return { blank: !t.trim(), bad: bad || '', missing, s: ${state}, h: location.hash }; })()`);
     const msgs = errors.splice(0);
+    if (typeof after?.s !== 'string') { // the press left the site or opened a page that failed to load: report it, open the page again
+      fail(where, `pressing ${next.k}`, [...msgs, 'the page could not be read after the press']); reopen++; await open(); errors = []; continue;
+    }
     if (after.blank) msgs.push('the page went blank');
     if (after.bad) msgs.push(`"${after.bad}" on the page`);
     if (after.missing && after.h !== u.route) msgs.push(`opened a missing page ${after.h}`);
@@ -122,12 +152,13 @@ for (const u of units) {
       errors = [];
     }
   }
+  if (count < MIN_CONTROLS) fail(where, `only ${count} control(s) found - the page did not draw fully`, []);
   pressed += count; pagesDone++;
-  console.log(`PASS  [${where}] ${count} controls pressed (page opened again ${reopen}×)`);
+  console.log(`PASS  [${where}] ${count} controls pressed in ${Math.round((Date.now() - tu) / 1000)} s (page opened again ${reopen}×)`);
 }
 
 await ev(`localStorage.setItem('tch-lang','en'); localStorage.setItem('tch.mode.v1', JSON.stringify('detailed')); localStorage.setItem('tch.theme.v1', JSON.stringify('light')); 1`);
 await send('Emulation.clearDeviceMetricsOverride');
-console.log(`\npages checked: ${pagesDone}\ncontrols pressed: ${pressed} in ${Math.round((Date.now() - t0) / 1000)} s (part ${partK} of ${partN})`);
+console.log(`\npages checked: ${pagesDone} of ${units.length} (part cost ${load[partK - 1]} of ${load.reduce((a, b) => a + b, 0)})\ncontrols pressed: ${pressed} in ${Math.round((Date.now() - t0) / 1000)} s (part ${partK} of ${partN})`);
 console.log(`${fails} failed check(s)`);
 process.exit(0);
