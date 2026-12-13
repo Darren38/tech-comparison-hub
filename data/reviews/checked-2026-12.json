@@ -205,5 +205,64 @@
         "text": "Under US$200 with an always-on display, sleep apnea notifications and temperature sensing, it stays the best start for people new to Apple Watch."
       }
     ]
+  },
+  {
+    "id": "9to5google-motorola-signature-27-review",
+    "kind": "review",
+    "source": "9to5google",
+    "class": "reviewer",
+    "title": "Motorola Signature 27 review: The OnePlus 16 we'll never get",
+    "url": "https://9to5google.com/2026/12/10/motorola-signature-27-review/",
+    "published": "2026-12-10",
+    "accessed": "2026-12-13",
+    "devices": [
+      "motorola-signature-27"
+    ],
+    "facets": [
+      "display",
+      "battery",
+      "camera",
+      "software",
+      "value"
+    ],
+    "method": "Full review by 9to5Google (rated 4 out of 5); findings from the review's own verdict and its pros and cons.",
+    "findings": [
+      {
+        "subject": "motorola-signature-27",
+        "facet": "display",
+        "stance": "positive",
+        "text": "The 120 Hz OLED is class-leadingly bright and dims lower than any phone the reviewer has tested, with DC dimming and 2,160 Hz PWM; some motion trailing shows at low brightness."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "Battery life and charging stand out among 2026 flagships."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "camera",
+        "stance": "positive",
+        "text": "The main and ultrawide cameras are the best the reviewer has used for white balance, dynamic range and motion."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "camera",
+        "stance": "negative",
+        "text": "The 3x telephoto looks great at 3x but falls behind rivals beyond it."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "software",
+        "stance": "neutral",
+        "text": "Hello UI's iPhone-style redesign has a few annoying quirks, offset by a seven-year update promise, useful features and Moto Pen Ultra support."
+      },
+      {
+        "subject": "motorola-signature-27",
+        "facet": "value",
+        "stance": "negative",
+        "text": "The price is the main drawback, and almost no accessories were available at launch."
+      }
+    ]
   }
 ]

@@ -1,0 +1,199 @@
+{
+  "id": "vivo-v80-fe",
+  "name": "vivo V80 FE",
+  "brand": "vivo",
+  "category": "smartphone",
+  "series": "V",
+  "form": "bar",
+  "status": "released",
+  "announced": "2026-12-10",
+  "released": "2026-12-10",
+  "aliases": [
+    "V80 FE",
+    "vivo V80FE"
+  ],
+  "summary": "The lower-priced V80: three 50 MP ZEISS cameras (main with OIS, 120-degree ultrawide, selfie), a 6.59-inch 120 Hz AMOLED, the Dimensity 7400-Turbo, a 7,000 mAh battery with 90 W charging, and IP68/IP69. On sale in Malaysia from 10 December 2026 at RM2,399 (6 GB / 256 GB).",
+  "highlights": [
+    "Three 50 MP ZEISS cameras",
+    "7,000 mAh, 90 W",
+    "6.59-inch 120 Hz AMOLED",
+    "IP68 and IP69"
+  ],
+  "prices": [
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 2399,
+      "config": "6 GB / 256 GB",
+      "date": "2026-12-10",
+      "type": "launch",
+      "source": "vivo",
+      "url": "https://shop.vivo.com/my/product/2790",
+      "class": "official",
+      "accessed": "2026-12-13",
+      "note": "Price on vivo's Malaysian store, in stock on 13 December 2026; Lowyat gives the same price at the 10 December launch. First-sale rewards from 12 December 2026 to 10 January 2027."
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1793610018152/fce6cba646573241c0a023e319fa43c4.png",
+    "page": "https://www.vivo.com/id/products/param/v80-fe",
+    "credit": "vivo Indonesia",
+    "checked": "2026-12-13"
+  },
+  "specs": {
+    "display": {
+      "size_in": 6.59,
+      "type": "AMOLED",
+      "resolution": "2750 × 1260",
+      "refresh_hz": 120,
+      "peak_nits": 3000,
+      "ppi": 459
+    },
+    "platform": {
+      "chipset": "dimensity-7400-turbo",
+      "cpu": "8 cores; 4 × 2.6 GHz + 4 × 2.0 GHz"
+    },
+    "memory": {
+      "ram_gb": [
+        6
+      ],
+      "storage_gb": [
+        256
+      ],
+      "ram_type": "LPDDR4X",
+      "storage_type": "UFS 3.1",
+      "card": "No"
+    },
+    "battery": {
+      "capacity_mah": 7000,
+      "chemistry": "Li-ion battery"
+    },
+    "charging": {
+      "wired_w": 90,
+      "claim": "90W FlashCharge"
+    },
+    "camera": {
+      "rear": [
+        {
+          "role": "main",
+          "mp": 50,
+          "aperture": "f/1.88",
+          "ois": true,
+          "sensor": "1/1.55\"",
+          "note": "ZEISS"
+        },
+        {
+          "role": "ultrawide",
+          "mp": 50,
+          "aperture": "f/2.05",
+          "note": "ZEISS, 120°"
+        }
+      ],
+      "front": "50 MP, f/2.0, autofocus",
+      "video": "4K"
+    },
+    "connectivity": {
+      "cellular": "5G",
+      "nfc": true,
+      "bluetooth": "Bluetooth 5.4",
+      "wifi": "Wi-Fi 6 (2.4 GHz, 5 GHz)",
+      "usb": "USB-C (USB 2.0)",
+      "positioning": "GPS, BeiDou, GLONASS, Galileo, QZSS"
+    },
+    "build": {
+      "dimensions": {
+        "height_mm": 157.78,
+        "width_mm": 74.53,
+        "depth_mm": 7.76
+      },
+      "weight_g": 201.0,
+      "ip": "IP68, IP69",
+      "back": "Glass"
+    },
+    "software": {
+      "launch_os": "OriginOS 7 (Android 17)"
+    },
+    "biometrics": {
+      "fingerprint": "Under display (optical)"
+    },
+    "misc": {
+      "colors": "Sparkling Gold, Chill Green, Soothing Black"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "official",
+      "source": "vivo",
+      "url": "https://www.vivo.com/id/products/param/v80-fe",
+      "checked": "2026-12-13",
+      "note": "Hardware from vivo Indonesia's specification page (13 December 2026): the same model as in Malaysia (colours, chip, battery, charging and cameras agree with Lowyat's Malaysian launch report). vivo Malaysia's own site has no V80 FE page yet. Size and weight are for Chill Green and Soothing Black (Sparkling Gold: 7.84 mm, 202 g). Anything the page does not state is left out."
+    },
+    "fields": {
+      "status": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2790",
+        "checked": "2026-12-13",
+        "note": "In stock on vivo's Malaysian store on 13 December 2026; Lowyat reported it on sale on 10 December."
+      },
+      "released": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/411343/vivo-v80-fe-launch-zeiss-imaging/",
+        "checked": "2026-12-13",
+        "note": "Lowyat (10 December 2026): available to buy on vivo's online store from launch day."
+      },
+      "announced": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/411343/vivo-v80-fe-launch-zeiss-imaging/",
+        "checked": "2026-12-13",
+        "note": "Malaysian launch on 10 December 2026; vivo Indonesia also sells it, and the date recorded is the Malaysian launch."
+      },
+      "specs.memory.ram_gb": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2790",
+        "checked": "2026-12-13",
+        "note": "Malaysia sells only 6 GB / 256 GB (vivo's store, Lowyat); Indonesia sells 8 GB versions."
+      },
+      "specs.memory.storage_gb": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2790",
+        "checked": "2026-12-13",
+        "note": "Malaysia sells only 6 GB / 256 GB (vivo's store, Lowyat)."
+      },
+      "specs.display.peak_nits": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/id/products/param/v80-fe",
+        "checked": "2026-12-13",
+        "note": "3,000 nits local peak (vivo); 1,800 nits high-brightness mode (Lowyat)."
+      },
+      "specs.camera.rear": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/id/products/param/v80-fe",
+        "checked": "2026-12-13",
+        "note": "Apertures and field of view from vivo; the main sensor size (1/1.55-inch) and OIS from Lowyat's Malaysian report."
+      },
+      "specs.misc.colors": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/411343/vivo-v80-fe-launch-zeiss-imaging/",
+        "checked": "2026-12-13",
+        "note": "Malaysian colours per Lowyat; vivo Indonesia lists the same three."
+      },
+      "specs.battery.capacity_mah": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://www.vivo.com/id/products/param/v80-fe",
+        "checked": "2026-12-13",
+        "note": "7,000 mAh typical; 6,800 mAh rated."
+      }
+    }
+  },
+  "dataStatus": "compiled"
+}

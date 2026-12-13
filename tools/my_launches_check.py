@@ -32,6 +32,10 @@ DEVICE_WORDS = re.compile(r"(?i)phone|galaxy|iphone|ipad|pixel|xiaomi|redmi|poco
 
 
 FILLER = {"by", "the", "with", "and", "series", "edition"}
+# Version 49: words that name a different model of the same phone ("V80 FE" is not the "V80"): when one follows the
+# device's name straight away in the text and the name lacks it, the text is about the other model. Only straight after
+# the name: "Buds Neo and Clip Pro" still matches the Buds Neo.
+VARIANTS = {"fe", "lite", "pro", "max", "ultra", "plus", "mini", "neo", "air", "se"}
 
 
 def words(s: str) -> set[str]:
@@ -65,10 +69,18 @@ def main() -> int:
     brands = {d["brand"] for d in devices}
     parent = {"redmi": {"xiaomi"}, "poco": {"xiaomi"}, "iqoo": {"vivo"}}  # "Xiaomi Redmi ...", "vivo iQOO ..." still match
     own = {d["id"]: {d["brand"]} | parent.get(d["brand"], set()) | words(d["name"]) for d in devices}
+    # the last word of each name, in order ("vivo V80" -> "v80"), for the variant rule below
+    last_word = {d["id"]: ([x.rstrip("+") for x in re.findall(r"[a-z0-9+]+", d["name"].lower()) if x not in FILLER] or [""])[-1] for d in devices}
 
     def matches(text: str) -> list[str]:
         w = text_words(text)
-        hits = [i for i, n in names if n and n <= w and len(n) >= 2 and not ((w & brands) - own[i])]
+        raw = [x.rstrip("+") for x in re.findall(r"[a-z0-9+]+", text.lower())]
+
+        def other_model(i: str) -> bool:
+            last = last_word[i]
+            return any(a == last and b in VARIANTS and b not in own[i] for a, b in zip(raw, raw[1:]))
+
+        hits = [i for i, n in names if n and n <= w and len(n) >= 2 and not ((w & brands) - own[i]) and not other_model(i)]
         return sorted(hits, key=lambda i: -len(dict(names)[i]))[:3]
 
     print(f"1. Malaysian launch headlines since {since} not matched to a hub device")

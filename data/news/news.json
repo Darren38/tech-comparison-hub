@@ -2682,5 +2682,83 @@
       "value"
     ],
     "summary": "The iQOO 16 starts at RM5,799 and the iQOO 16s at RM3,199 in Malaysia. Pre-orders from 8 to 17 December 2026 include a RM200 (16) or RM100 (16s) discount plus free accessories, an extra year of warranty and three months of Google AI Pro. Both are rated IP68 and IP69."
+  },
+  {
+    "id": "lowyat-vivo-v80-fe-malaysia-launch",
+    "kind": "news",
+    "type": "price",
+    "region": "MY",
+    "source": "lowyat",
+    "class": "news",
+    "title": "Vivo V80 FE Officially Launches With ZEISS Imaging, 7,000mAh Battery",
+    "url": "https://www.lowyat.net/2026/411343/vivo-v80-fe-launch-zeiss-imaging/",
+    "published": "2026-12-10",
+    "accessed": "2026-12-13",
+    "devices": [
+      "vivo-v80-fe"
+    ],
+    "facets": [
+      "camera",
+      "battery",
+      "value"
+    ],
+    "summary": "The vivo V80 FE is on sale in Malaysia at RM2,399 for its only version, 6 GB / 256 GB, with instalments from RM99.96 a month over 24 months. It has a 6.59-inch 120 Hz AMOLED, the Dimensity 7400-Turbo, a 7,000 mAh battery with 90 W charging, a 50 MP ZEISS main camera with OIS, a 50 MP 120-degree ultrawide and a 50 MP selfie camera; it comes in Sparkling Gold, Chill Green and Soothing Black."
+  },
+  {
+    "id": "fonearena-xiaomi-18-pro-india-date",
+    "kind": "news",
+    "type": "availability",
+    "source": "fonearena",
+    "class": "news",
+    "title": "Xiaomi 18 Pro India launch set for January 7th",
+    "url": "https://www.fonearena.com/blog/498493/xiaomi-18-pro-india-launch-date.html",
+    "published": "2026-12-10",
+    "accessed": "2026-12-13",
+    "devices": [
+      "xiaomi-18-pro"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "Xiaomi's teasers set 7 January 2027 for the Xiaomi 18 Pro's launch in India, the model with the small rear screen and Leica cameras. Indian prices and versions were not announced yet."
+  },
+  {
+    "id": "ithome-xiaomi-18-first-sale",
+    "kind": "news",
+    "type": "analysis",
+    "source": "ithome",
+    "class": "news",
+    "title": "小米 18 标准版手机首销当晚数据曝光，同比上代同期增长 100%",
+    "url": "https://www.ithome.com/1/040/180.htm",
+    "published": "2026-12-10",
+    "accessed": "2026-12-13",
+    "devices": [
+      "xiaomi-18"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "According to the Weibo blogger 数码闲聊站, quoted by IT之家, the Xiaomi 18 sold twice as many units on its first evening as the previous standard model did at the same point. IT之家 repeats the China prices: CNY 5,499 to 7,499, or CNY 4,999 for 12 GB / 256 GB with the national subsidy. The figure is a blogger's claim, not Xiaomi's.",
+    "lang": "zh"
+  },
+  {
+    "id": "mydrivers-iphone-18-pro-10m-activations",
+    "kind": "news",
+    "type": "analysis",
+    "source": "mydrivers",
+    "class": "news",
+    "title": "苹果依然无敌！iPhone 18 Pro系列激活销量破1000万：开售不到三个月",
+    "url": "https://news.mydrivers.com/1/1172/1172672.htm",
+    "published": "2026-12-11",
+    "accessed": "2026-12-13",
+    "devices": [
+      "apple-iphone-18-pro",
+      "apple-iphone-18-pro-max"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "The blogger 数码闲聊站, quoted by 快科技 (MyDrivers), says the iPhone 18 Pro and Pro Max passed 10 million activations on 7 December, 81 days after going on sale on 18 September. China prices start at CNY 9,999 (Pro) and CNY 10,999 (Pro Max), both from 256 GB. The figure is a blogger's claim, not Apple's.",
+    "lang": "zh"
   }
 ]

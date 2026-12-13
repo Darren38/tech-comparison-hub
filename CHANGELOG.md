@@ -1,5 +1,16 @@
 # Changelog
 
+## 13 December 2026
+
+
+Weekly update: this week's checked news and review, the vivo V80 FE, and much faster tests that no longer use the headline relay.
+
+- vivo V80 FE added: on sale in Malaysia since 10 December at RM2,399 (6 GB / 256 GB) on vivo's Malaysian store, with its specifications from vivo's own specification page and its official picture.
+- 4 news reports: the vivo V80 FE Malaysian launch, the Xiaomi 18 Pro's India launch date, first-day Xiaomi 18 sales and iPhone 18 Pro activations (both a blogger's figures, marked as such).
+- 1 review: the Motorola Signature 27 (9to5Google).
+- Tests: the test browser no longer calls the live-headline relay. It never worked from the test server's address, so the News and Reviews pages retried it every time they reopened: the button test spent about 10 minutes per page there and each run sent tens of thousands of requests through the relay. The pages now use the saved headlines in tests, as they effectively did before.
+- The weekly Malaysian-launch check no longer takes a "V80 FE" article for the V80 (or a Pro, Lite, Max, Ultra, Plus, Mini, Neo, Air or SE model for the plain one).
+
 ## 10 December 2026
 
 

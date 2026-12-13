@@ -118,7 +118,13 @@ jobs:
         run: |
           if [ "$FULL" != "true" ] && [ -n "$CHANGED" ]; then export LINKCHECK_DEVICES="$CHANGED"; fi
           python -m http.server 8080 --bind 127.0.0.2 > /tmp/server.log 2>&1 &
+          # Version 49: the relay answers only the live site, localhost and 127.0.0.1, so from 127.0.0.2 every live collection
+          # failed, the News and Reviews pages tried again each time they reopened (about 10 min per page in the button
+          # test) and each try still ran the relay for about 39 feeds (tens of thousands of requests on the owner's
+          # Cloudflare account per run). The tests use the saved headlines, as they effectively did; persona 3 checks the
+          # page without them.
           google-chrome --headless=new --no-sandbox --disable-gpu --no-first-run --remote-debugging-port=9222 \
+            --host-resolver-rules="MAP tech-hub-relay.darren38.workers.dev ~NOTFOUND" \
             --user-data-dir=/tmp/chrome-profile about:blank > /tmp/chrome.log 2>&1 &
           for i in $(seq 1 30); do
             curl -sf http://127.0.0.1:9222/json/version > /dev/null && curl -sf http://127.0.0.2:8080/ > /dev/null && break
