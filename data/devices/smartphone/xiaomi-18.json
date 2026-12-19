@@ -82,7 +82,8 @@
       "size_in": 6.4,
       "type": "LTPO OLED",
       "refresh_hz": 120,
-      "peak_nits": 4000
+      "peak_nits": 4000,
+      "resolution": "2436 × 1120"
     },
     "platform": {
       "chipset": "snapdragon-8-elite-gen-6"
@@ -131,6 +132,18 @@
     },
     "misc": {
       "colors": "White, Black, Ice Purple"
+    },
+    "charging": {
+      "wired_w": 100,
+      "wireless_w": 50
+    },
+    "build": {
+      "dimensions": {
+        "height_mm": 151.8,
+        "width_mm": 72,
+        "depth_mm": 8.41
+      },
+      "weight_g": 200
     }
   },
   "provenance": {
@@ -139,7 +152,7 @@
       "source": "fonearena",
       "url": "https://www.fonearena.com/blog/498537/xiaomi-18-price-specifications.html",
       "checked": "2026-12-10",
-      "note": "Launch reports by FoneArena and IT之家 (10 December 2026); only values both state are recorded. FoneArena also lists 100 W wired / 50 W wireless charging, 200 g and 151.8 × 72 × 8.41 mm, left out until a second source or Xiaomi's page confirms them."
+      "note": "Launch reports by FoneArena and IT之家 (10 December 2026); only values both state are recorded. Charging, resolution, size and weight were added on 19 December 2026 from Xiaomi's own specification page."
     },
     "fields": {
       "status": {
@@ -190,6 +203,27 @@
         "url": "https://www.ithome.com/1/040/111.htm",
         "checked": "2026-12-10",
         "note": "7,250 mAh Xiaomi Jinshajiang battery, 28 % silicon content (IT之家 and FoneArena)."
+      },
+      "specs.display.resolution": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/prod/xiaomi-18/specs",
+        "checked": "2026-12-19",
+        "note": "Xiaomi's specification page: 2436 × 1120 AMOLED."
+      },
+      "specs.charging": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/prod/xiaomi-18/specs",
+        "checked": "2026-12-19",
+        "note": "Xiaomi's specification page: 100 W wired and 50 W wireless HyperCharge."
+      },
+      "specs.build": {
+        "class": "official",
+        "source": "xiaomi",
+        "url": "https://www.mi.com/prod/xiaomi-18/specs",
+        "checked": "2026-12-19",
+        "note": "Xiaomi's specification page: 151.8 × 72 × 8.41 mm and 200 g in Black and White; Ice Purple 8.53 mm and 205 g."
       }
     }
   },

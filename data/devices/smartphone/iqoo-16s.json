@@ -5,7 +5,7 @@
   "category": "smartphone",
   "series": "iQOO",
   "form": "bar",
-  "status": "pre-order",
+  "status": "released",
   "announced": "2026-12-08",
   "summary": "A smaller iQOO on the Snapdragon 8s Gen 4: 6.59-inch 144 Hz AMOLED screen, a 7,650 mAh battery with 90 W charging, and 50 MP main and 50 MP periscope cameras. Launched in Malaysia on 8 December 2026 from RM3,199 (pre-order, shipping from 16 December).",
   "prices": [
@@ -20,7 +20,7 @@
       "url": "https://shop.vivo.com/my/product/2788",
       "class": "official",
       "accessed": "2026-12-09",
-      "note": "Normal price on vivo's Malaysian store; RM3,099 pre-order price at the 8 December launch (Nasi Lemak Tech), RM2,999 on the store on 9 December. Online only (iQOO Malaysia). Pre-order; shipping starts 16 December 2026 (vivo's store). Pre-order gifts include iQOO Buds and an extended warranty (Lowyat)."
+      "note": "Normal price on vivo's Malaysian store; RM3,099 pre-order price at the 8 December launch (Nasi Lemak Tech), RM2,999 on the store on 9 December. Online only (iQOO Malaysia). Shipping from 16 December 2026; on sale (Buy now) on vivo's store on 19 December at the same prices. Pre-order gifts include iQOO Buds and an extended warranty (Lowyat)."
     },
     {
       "region": "MY",
@@ -145,8 +145,8 @@
         "class": "official",
         "source": "vivo",
         "url": "https://shop.vivo.com/my/product/2788",
-        "checked": "2026-12-09",
-        "note": "On pre-order on vivo's Malaysian store, shipping from 16 December 2026."
+        "checked": "2026-12-19",
+        "note": "On sale on vivo's Malaysian store on 19 December 2026 (Buy now, no longer pre-order)."
       },
       "specs.misc.colors": {
         "class": "official",
@@ -168,8 +168,16 @@
         "url": "https://www.iqoo.com/my/products/param/iqoo-16s",
         "checked": "2026-12-09",
         "note": "5,000 nits local peak; 1,800 nits high-brightness mode."
+      },
+      "released": {
+        "class": "official",
+        "source": "vivo",
+        "url": "https://shop.vivo.com/my/product/2788",
+        "checked": "2026-12-19",
+        "note": "vivo's Malaysian store gave 16 December 2026 as the first shipping date during the pre-order (checked 9 December)."
       }
     }
   },
-  "dataStatus": "compiled"
+  "dataStatus": "compiled",
+  "released": "2026-12-16"
 }

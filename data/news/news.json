@@ -2760,5 +2760,120 @@
     ],
     "summary": "The blogger 数码闲聊站, quoted by 快科技 (MyDrivers), says the iPhone 18 Pro and Pro Max passed 10 million activations on 7 December, 81 days after going on sale on 18 September. China prices start at CNY 9,999 (Pro) and CNY 10,999 (Pro Max), both from 256 GB. The figure is a blogger's claim, not Apple's.",
     "lang": "zh"
+  },
+  {
+    "id": "lowyat-huawei-watch-d3-malaysia-launch",
+    "kind": "news",
+    "type": "price",
+    "region": "MY",
+    "source": "lowyat",
+    "class": "news",
+    "title": "Huawei Watch D3 Officially Launches In Malaysia",
+    "url": "https://www.lowyat.net/2026/411621/huawei-watch-d3-officially-launches-in-malaysia/",
+    "published": "2026-12-15",
+    "accessed": "2026-12-19",
+    "devices": [
+      "huawei-watch-d3"
+    ],
+    "facets": [
+      "health",
+      "battery",
+      "value"
+    ],
+    "summary": "The Huawei Watch D3 launched in Malaysia at RM1,999 in Mocha Gold, Gold and Black, with free gifts worth RM1,303 while stocks last. It is the first in the series with 24-hour ambulatory blood pressure monitoring (ABPM) using an airbag strap; battery life is up to six days in normal use and about one day with ABPM on. Lowyat's writer needed a few tries before getting a reading."
+  },
+  {
+    "id": "malaymail-huawei-pura-x-max-malaysia-reservations",
+    "kind": "news",
+    "type": "availability",
+    "region": "MY",
+    "source": "malaymail",
+    "class": "news",
+    "title": "Like the iPhone Duo? Huawei's Pura X Max is coming to Malaysia",
+    "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/16/like-the-iphone-duo-huaweis-pura-x-max-is-coming-to-malaysia/247374",
+    "published": "2026-12-16",
+    "accessed": "2026-12-19",
+    "devices": [
+      "huawei-pura-x-max",
+      "apple-iphone-duo"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "Huawei Malaysia takes RM100 deposits for the Pura X Max wide foldable until 6 January 2027, with a RM1,000 rebate and gifts worth RM2,087; the balance is payable from 6 to 20 January, which points to a 6 January launch. The Malaysian price is not announced yet. The Malaysian model has 12 GB of memory with 256 GB or 512 GB, the Kirin 9030 Pro, a 7.7-inch inner and 5.4-inch cover screen, and a 5,300 mAh battery."
+  },
+  {
+    "id": "fonearena-iqoo-16s-india-date",
+    "kind": "news",
+    "type": "availability",
+    "source": "fonearena",
+    "class": "news",
+    "title": "iQOO 16s price segment confirmed ahead of India launch on January 7",
+    "url": "https://www.fonearena.com/blog/499035/iqoo-16s-price-teaser-india.html",
+    "published": "2026-12-18",
+    "accessed": "2026-12-19",
+    "devices": [
+      "iqoo-16s"
+    ],
+    "facets": [
+      "value",
+      "battery"
+    ],
+    "summary": "iQOO confirmed 7 January 2027 for the iQOO 16s launch in India, in the Rs 60,000 to 70,000 segment. It has the Snapdragon 8s Gen 4, a 7,650 mAh silicon-anode battery in a 7.99 mm body, OriginOS 7, and five Android upgrades with seven years of security updates. It has been sold in Malaysia since December."
+  },
+  {
+    "id": "ithome-honor-magic9-pro-max-lucky-red",
+    "kind": "news",
+    "type": "price",
+    "source": "ithome",
+    "class": "news",
+    "title": "荣耀Magic9 Pro Max红色版新机8499元限定开售",
+    "url": "https://www.ithome.com/1/042/875.htm",
+    "published": "2026-12-16",
+    "accessed": "2026-12-19",
+    "devices": [
+      "honor-magic9-pro-max"
+    ],
+    "facets": [
+      "value"
+    ],
+    "summary": "HONOR announced a limited red New Year edition of the Magic9 Pro Max in China: 16 GB / 1 TB for CNY 8,499, and a photography kit bundle for CNY 10,999, both on sale from 24 December. The hardware is unchanged. IT之家 adds HONOR's claim that the Magic9 series sold more than 728,600 units by week 49.",
+    "lang": "zh"
+  },
+  {
+    "id": "sammobile-galaxy-a16-one-ui-9-india",
+    "kind": "news",
+    "type": "software-update",
+    "source": "sammobile",
+    "class": "news",
+    "title": "Galaxy A16 finally gets stable One UI 9.0 update in India",
+    "url": "https://www.sammobile.com/news/galaxy-a16-finally-gets-stable-one-ui-9-0-update-india/",
+    "published": "2026-12-18",
+    "accessed": "2026-12-19",
+    "devices": [
+      "samsung-galaxy-a16-5g"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "Samsung released the stable One UI 9.0 (Android 17) update for the Galaxy A16 5G in India (firmware A166PXXU9EZK4, about 2.85 GB without the beta), weeks after South Korea, the US and other markets. It includes the November 2026 security patch."
+  },
+  {
+    "id": "sammobile-galaxy-s23-fe-december-patch",
+    "kind": "news",
+    "type": "software-update",
+    "source": "sammobile",
+    "class": "news",
+    "title": "New Galaxy S23 FE update is live, and it's still stuck on One UI 8.5",
+    "url": "https://www.sammobile.com/news/new-samsung-galaxy-s23-fe-update-released-not-one-ui-9/",
+    "published": "2026-12-19",
+    "accessed": "2026-12-19",
+    "devices": [
+      "samsung-galaxy-s23-fe"
+    ],
+    "facets": [
+      "software"
+    ],
+    "summary": "The Galaxy S23 FE's new update in South Korea (S711NKSSKEZL3) brings the December 2026 security patch but not One UI 9.0. It is the only Galaxy S23 model still on One UI 8.5; the S23, S23+ and S23 Ultra got One UI 9.0 in October."
   }
 ]

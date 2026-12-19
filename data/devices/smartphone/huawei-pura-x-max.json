@@ -1,0 +1,181 @@
+{
+  "id": "huawei-pura-x-max",
+  "name": "Huawei Pura X Max",
+  "brand": "huawei",
+  "category": "smartphone",
+  "series": "Pura",
+  "form": "foldable",
+  "status": "released",
+  "released": "2026-04-25",
+  "segment": "flagship",
+  "summary": "Huawei's wide foldable that opens sideways into a 7.7-inch landscape screen, with a 5.4-inch cover screen, the Kirin 9030 Pro, a variable-aperture 50 MP main camera with a 3.5x telephoto, and a 5,300 mAh battery. On sale in China since 25 April 2026; Huawei Malaysia takes RM100 reservations ahead of an expected 6 January 2027 launch, price not announced yet.",
+  "highlights": [
+    "Wide foldable: 7.7-inch inner, 5.4-inch cover",
+    "Kirin 9030 Pro",
+    "5,300 mAh, 66 W wired, 50 W wireless",
+    "From CN¥10,999"
+  ],
+  "prices": [
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 10999,
+      "date": "2026-04-25",
+      "type": "launch",
+      "source": "ithome",
+      "url": "https://www.ithome.com/0/943/394.htm",
+      "class": "news",
+      "accessed": "2026-12-19",
+      "note": "IT之家 (25 April 2026): starting price at the China first sale."
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura-x-max/list-ice-white.png",
+    "page": "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
+    "credit": "Huawei Malaysia",
+    "checked": "2026-12-19"
+  },
+  "specs": {
+    "display": {
+      "size_in": 7.7,
+      "type": "Foldable LTPO OLED",
+      "resolution": "2584 × 1828",
+      "ppi": 412,
+      "refresh_hz": 120,
+      "cover": "5.4-inch OLED, 1848 × 1264, 1–120 Hz LTPO"
+    },
+    "platform": {
+      "chipset": "kirin-9030-pro"
+    },
+    "memory": {
+      "ram_gb": [
+        12
+      ],
+      "storage_gb": [
+        256,
+        512
+      ],
+      "card": "No"
+    },
+    "battery": {
+      "capacity_mah": 5300,
+      "rated_mah": 5150
+    },
+    "charging": {
+      "wired_w": 66,
+      "wireless_w": 50
+    },
+    "camera": {
+      "rear": [
+        {
+          "role": "main",
+          "mp": 50,
+          "aperture": "f/1.4–f/4.0",
+          "ois": true,
+          "focal_mm": 23,
+          "note": "RYYB, variable aperture"
+        },
+        {
+          "role": "ultrawide",
+          "mp": 12.5,
+          "aperture": "f/2.2",
+          "focal_mm": 13,
+          "note": "RYYB"
+        },
+        {
+          "role": "telephoto",
+          "mp": 50,
+          "aperture": "f/2.2",
+          "ois": true,
+          "focal_mm": 81,
+          "zoom_x": 3.5,
+          "note": "RYYB"
+        }
+      ],
+      "zoom_optical_x": 3.5,
+      "front": "8 MP on each screen (f/2.4 folded, f/2.2 unfolded)",
+      "video": "4K"
+    },
+    "connectivity": {
+      "cellular": "5G",
+      "nfc": true,
+      "bluetooth": "Bluetooth 6.0",
+      "wifi": "Wi-Fi 7 (2.4 GHz, 5 GHz)",
+      "usb": "USB-C (USB 3.1 Gen 1, DisplayPort 1.2)",
+      "positioning": "GPS (L1 + L5), BeiDou, GLONASS, Galileo, QZSS, NavIC"
+    },
+    "build": {
+      "weight_g": 229,
+      "ip": "IP58, IP59",
+      "thickness": "11.2 mm folded, 5.2 mm unfolded",
+      "dimensions": {
+        "height_mm": 120,
+        "width_mm": 85,
+        "depth_mm": 11.2
+      }
+    },
+    "software": {
+      "launch_os": "HarmonyOS 6.1 (China); EMUI 16.0 on the Malaysian model"
+    },
+    "misc": {
+      "colors": "Malaysia: Ice White, Midnight Black, Bordeaux Red"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "official",
+      "source": "huawei",
+      "url": "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
+      "checked": "2026-12-19",
+      "note": "Read from Huawei Malaysia's specification page (model HOP-LX9) on 19 December 2026; anything the page does not state is left out. Width 166.5 mm unfolded; folded thickness without the camera."
+    },
+    "fields": {
+      "official_page": {
+        "class": "official",
+        "source": "huawei",
+        "url": "https://consumer.huawei.com/my/phones/pura-x-max/",
+        "checked": "2026-12-19",
+        "note": "Huawei Pura X Max page on Huawei Malaysia's site."
+      },
+      "released": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/0/943/394.htm",
+        "checked": "2026-12-19",
+        "note": "IT之家 (25 April 2026): on sale in China from 10:08 that day, from CNY 10,999. Huawei announced it in April; no exact announcement date was found."
+      },
+      "status": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/0/943/394.htm",
+        "checked": "2026-12-19",
+        "note": "On sale in China since 25 April 2026. Malaysia: reservations only (Malay Mail, 16 December 2026)."
+      },
+      "specs.platform.chipset": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/0/943/394.htm",
+        "checked": "2026-12-19",
+        "note": "IT之家: every version uses the Kirin 9030 Pro (Huawei's page does not name the chip); Malay Mail says the same for the Malaysian model."
+      },
+      "specs.software.launch_os": {
+        "class": "official",
+        "source": "huawei",
+        "url": "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
+        "checked": "2026-12-19",
+        "note": "EMUI 16.0 on Huawei Malaysia's page; HarmonyOS 6.1 in China (IT之家)."
+      }
+    }
+  },
+  "availability": {
+    "MY": {
+      "status": "not-launched",
+      "checked": "2026-12-19",
+      "source": "malaymail",
+      "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/16/like-the-iphone-duo-huaweis-pura-x-max-is-coming-to-malaysia/247374",
+      "note": "Not on sale yet: Huawei Malaysia takes RM100 reservations until 6 January 2027 (RM1,000 rebate); the balance is payable 6-20 January, pointing to a 6 January launch. Malaysian price not announced (Malay Mail, 16 December 2026)."
+    }
+  },
+  "dataStatus": "compiled"
+}

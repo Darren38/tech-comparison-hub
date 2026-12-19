@@ -1,5 +1,17 @@
 # Changelog
 
+## 19 December 2026
+
+
+Weekly update: this week's checked news and review, two Huawei devices coming to Malaysia, and the iQOO 16 series now on sale.
+
+- Huawei Watch D3 added: Huawei's 24-hour blood-pressure watch, launched in Malaysia on 15 December at RM1,999, with its specifications from Huawei Malaysia's own page and its official picture.
+- Huawei Pura X Max added: the wide foldable on sale in China since April. Huawei Malaysia takes RM100 reservations ahead of an expected 6 January launch; the Malaysian price is not announced yet, so it shows as not launched in Malaysia.
+- iQOO 16s: now released (shipping in Malaysia from 16 December; vivo's store sells it without pre-order). The iQOO 16's Malaysian notes are updated the same way.
+- Xiaomi 18: screen resolution, 100 W wired / 50 W wireless charging, size and weight added from Xiaomi's own specification page.
+- 6 news reports: the Watch D3 and Pura X Max in Malaysia, the iQOO 16s India date, the HONOR Magic9 Pro Max red edition, One UI 9 for the Galaxy A16 5G in India, and the Galaxy S23 FE still waiting for One UI 9.
+- 1 review: the HONOR Magic9 Pro Max (Engadget).
+
 ## 13 December 2026
 
 

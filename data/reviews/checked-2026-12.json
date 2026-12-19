@@ -264,5 +264,65 @@
         "text": "The price is the main drawback, and almost no accessories were available at launch."
       }
     ]
+  },
+  {
+    "id": "engadget-honor-magic9-pro-max-review",
+    "kind": "review",
+    "source": "engadget",
+    "class": "reviewer",
+    "title": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
+    "url": "https://www.engadget.com/2347863/honor-magic9-pro-max-review/",
+    "published": "2026-12-17",
+    "accessed": "2026-12-19",
+    "devices": [
+      "honor-magic9-pro-max"
+    ],
+    "facets": [
+      "performance",
+      "audio",
+      "battery",
+      "camera",
+      "build",
+      "software"
+    ],
+    "method": "Full review by Engadget (rated 8.8 out of 10) of the global model; findings from the review's own text and verdict.",
+    "findings": [
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "performance",
+        "stance": "positive",
+        "text": "It never slowed or got warm, including long gaming sessions and a 90-minute recording while charging."
+      },
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "audio",
+        "stance": "positive",
+        "text": "The two speakers are loud and airy, good enough for films and music without headphones."
+      },
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "battery",
+        "stance": "positive",
+        "text": "A day and a half of heavy use per charge; with normal use the reviewer charged it every other day."
+      },
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "camera",
+        "stance": "positive",
+        "text": "Photos have natural, iPhone-like colour with plenty of detail, and the 200 MP telephoto holds up far into digital zoom; video can be shot in ARRI LogC3."
+      },
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "camera",
+        "stance": "negative",
+        "text": "Stabilisation did not live up to the 'gimbal-level' claim: handheld shots in a crowd were often blurred."
+      },
+      {
+        "subject": "honor-magic9-pro-max",
+        "facet": "build",
+        "stance": "negative",
+        "text": "The design and the MagicOS look copy the iPhone 17 Pro Max and iOS so closely that the reviewer sees it as a weakness."
+      }
+    ]
   }
 ]

@@ -1,0 +1,144 @@
+{
+  "id": "huawei-watch-d3",
+  "name": "Huawei Watch D3",
+  "brand": "huawei",
+  "category": "smartwatch",
+  "series": "Watch",
+  "form": "watch",
+  "status": "released",
+  "announced": "2026-09-02",
+  "released": "2026-09-29",
+  "summary": "Huawei's third blood-pressure watch and the first with 24-hour ambulatory monitoring (ABPM) through an airbag strap: a 1.92-inch AMOLED, ECG, about 40 g and 11.3 mm thick, up to 6 days per charge (about 1 day with ABPM on). Launched in Malaysia on 15 December 2026 at RM1,999.",
+  "highlights": [
+    "24-hour blood pressure monitoring (ABPM)",
+    "1.92-inch AMOLED",
+    "Up to 6 days (1 day with ABPM)",
+    "RM1,999 in Malaysia"
+  ],
+  "prices": [
+    {
+      "region": "MY",
+      "currency": "MYR",
+      "amount": 1999,
+      "date": "2026-12-15",
+      "type": "launch",
+      "source": "lowyat",
+      "url": "https://www.lowyat.net/2026/411621/huawei-watch-d3-officially-launches-in-malaysia/",
+      "class": "news",
+      "accessed": "2026-12-19",
+      "note": "Lowyat (15 December 2026), with free gifts worth RM1,303 while stocks last. Huawei Malaysia's own page shows Pre-Order Now and instalments of RM55.53 x 36 months on 19 December."
+    },
+    {
+      "region": "CN",
+      "currency": "CNY",
+      "amount": 2988,
+      "date": "2026-09-29",
+      "type": "launch",
+      "source": "ithome",
+      "url": "https://www.ithome.com/1/008/224.htm",
+      "class": "news",
+      "accessed": "2026-12-19",
+      "note": "IT之家: on sale in China from 29 September 2026; CNY 2,539.80 with the national subsidy."
+    }
+  ],
+  "image": {
+    "kind": "official",
+    "src": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-d3/list-mocha-gold.png",
+    "page": "https://consumer.huawei.com/my/wearables/watch-d3/specs/",
+    "credit": "Huawei Malaysia",
+    "checked": "2026-12-19"
+  },
+  "specs": {
+    "display": {
+      "size_in": 1.92,
+      "type": "AMOLED",
+      "resolution": "408 × 480",
+      "ppi": 328
+    },
+    "battery": {
+      "capacity_mah": 540,
+      "life_h": 144
+    },
+    "connectivity": {
+      "nfc": true,
+      "bluetooth": "2.4 GHz, Bluetooth 6.0 supporting BR and BLE",
+      "compatibility": "Android 8.0 or later, iOS 13.0 or later"
+    },
+    "build": {
+      "dimensions": {
+        "height_mm": 46.5,
+        "width_mm": 41,
+        "depth_mm": 11.3
+      },
+      "weight_g": 40.0,
+      "material": "Aluminium alloy case"
+    },
+    "sensors": "9-axis IMU sensor (Accelerometer sensor, Gyroscope sensor, Magnetometer sensor), Optical heart rate sensor, ECG sensor, Ambient light sensor, Barometer sensor, Temperature sensor, Differential pressure sensor, Hall sensor",
+    "audio": {
+      "speaker": true,
+      "microphone": true
+    },
+    "charging": {
+      "claim": "Charger: 5-10 V / 2 A",
+      "wireless": true
+    },
+    "misc": {
+      "colors": "Mocha Gold, Gold, Black",
+      "wrist": "130-210 mm (M strap 130-160 mm, L strap 161-210 mm)"
+    }
+  },
+  "provenance": {
+    "default": {
+      "class": "official",
+      "source": "huawei",
+      "url": "https://consumer.huawei.com/my/wearables/watch-d3/specs/",
+      "checked": "2026-12-19",
+      "note": "Read from Huawei Malaysia's specification page on 19 December 2026; anything the page does not state is left out. Weight is without the strap; thickness is the thinnest point, without the sensor area."
+    },
+    "fields": {
+      "official_page": {
+        "class": "official",
+        "source": "huawei",
+        "url": "https://consumer.huawei.com/my/wearables/watch-d3/",
+        "checked": "2026-12-19",
+        "note": "Huawei Watch D3 page on Huawei Malaysia's site (Pre-Order Now on 19 December 2026)."
+      },
+      "announced": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/0/997/672.htm",
+        "checked": "2026-12-19",
+        "note": "IT之家 (2 September 2026): launched abroad at EUR 449 with orders open."
+      },
+      "released": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/1/008/224.htm",
+        "checked": "2026-12-19",
+        "note": "IT之家: on sale in China from 29 September 2026. Malaysian launch 15 December 2026 (Lowyat)."
+      },
+      "status": {
+        "class": "news",
+        "source": "lowyat",
+        "url": "https://www.lowyat.net/2026/411621/huawei-watch-d3-officially-launches-in-malaysia/",
+        "checked": "2026-12-19",
+        "note": "On sale in China since 29 September; Lowyat (15 December) says it is available in Malaysia, while Huawei Malaysia's page still shows Pre-Order Now on 19 December."
+      },
+      "specs.battery.capacity_mah": {
+        "class": "news",
+        "source": "ithome",
+        "url": "https://www.ithome.com/1/008/224.htm",
+        "checked": "2026-12-19",
+        "note": "IT之家; Huawei Malaysia's page gives battery life (6 days typical, 1 day with ABPM) but not the capacity."
+      },
+      "specs.battery.life_h": {
+        "class": "official",
+        "source": "huawei",
+        "url": "https://consumer.huawei.com/my/wearables/watch-d3/specs/",
+        "checked": "2026-12-19",
+        "note": "Up to 6 days in Huawei's typical use (six blood pressure and five ECG readings a day); up to 1 day with ABPM every 15 minutes."
+      }
+    }
+  },
+  "dataStatus": "compiled"
+}
